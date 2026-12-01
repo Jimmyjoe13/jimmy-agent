@@ -110,3 +110,10 @@ format défini dans `04-procedures.md` § Journal). Remplace `site-jimy/JOURNAL_
 - Fait : Vercel relié au dépôt GitHub (racine `site-jimy`, production `main`, aperçu de branche testé) ; clé de déploiement `jimy-seo-bot` (écriture) ; clone partiel sur le VPS `/home/jimmy/jimy-seo/jimmy-agent` ; clé Google `~/.secrets/jimy_seo_google.json` ; skill Hermes `jimy-seo` ; tâches planifiées jimy-seo-rapport (lun. 07:00 UTC), jimy-seo-production (lun. 08:00), jimy-seo-suivi (jeu. 08:00), jimy-seo-mensuel (1er, 07:00) ; hubs `/guides/` et `/en/guides/` + lien « Guides » sur les accueils.
 - Résultat : outils testés sur le VPS (Search Console, calendrier, vérificateur, suggestions, périmètre).
 - Suite : test Telegram `SEO ETAT` par Jimmy ; S01 produite le lundi 30/11 à 08:00 UTC.
+
+### 2026-12-01 — P4 rapport mensuel novembre (--jours 28)
+- Fait : rapport complet écrit dans `docs/seo/rapports/2026-11.md` (aucun déclencheur
+  R1-R5, aucune alerte A1, rien ajouté au backlog).
+- Résultat : GSC 100 impressions (+317 %), 2 clics, pos. 7,8 ; hors marque 0 clic /
+  2 impressions. GA4 : 35 sessions organiques (+338 %), 0 téléchargement.
+- Suite : suivi hebdomadaire et P5 pour les premiers signaux hors marque.
