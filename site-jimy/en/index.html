@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jimy — Autonomous Windows AI Agent | Voice & Open Source</title>
-<meta name="description" content="The 3D AI agent that lives on your Windows desktop. Speak to it, automate PC tasks and files locally. 100% free, private & open source. Download now!">
+<meta name="description" content="The 3D AI agent on your Windows desktop. Speak out loud to automate files and PC tasks. Free, open source app with local or cloud models. Download Jimy!">
 <meta name="theme-color" content="#0a0e1c">
 <link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
@@ -12,7 +12,7 @@
 <link rel="canonical" href="https://jimy-agent.me/en/">
 <link rel="alternate" hreflang="fr" href="https://jimy-agent.me/">
 <link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/">
-<link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/">
+<link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/">
 <script>window.JIMY_GA4_ID = "G-FK2NSSHQWM";</script>
 <link rel="stylesheet" href="/assets/site.css">
 
@@ -20,7 +20,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://jimy-agent.me/en/">
 <meta property="og:title" content="Jimy — Autonomous Windows AI Agent | Voice & Open Source">
-<meta property="og:description" content="The 3D AI agent that lives on your Windows desktop. Speak to it, automate PC tasks and files locally. 100% free, private & open source. Download now!">
+<meta property="og:description" content="The 3D AI agent on your Windows desktop. Speak out loud to automate files and PC tasks. Free, open source app with local or cloud models. Download Jimy!">
 <meta property="og:image" content="https://jimy-agent.me/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -34,7 +34,7 @@
   "operatingSystem": "Windows 10, Windows 11 (64-bit)",
   "applicationCategory": "UtilitiesApplication",
   "softwareVersion": "0.2.4",
-  "description": "Autonomous AI agent embodied by a 3D companion on your Windows desktop. 100% local Whisper voice recognition, file automation, and Model Context Protocol (MCP) integrations.",
+  "description": "Autonomous AI agent embodied by a 3D companion on your Windows desktop. Local Whisper voice recognition, file automation, and MCP servers, with local or cloud AI models.",
   "url": "https://jimy-agent.me/en/",
   "downloadUrl": "https://github.com/Jimmyjoe13/jimmy-agent/releases/latest",
   "image": "https://jimy-agent.me/assets/og.png",
@@ -66,7 +66,7 @@
       "name": "Is Jimy really free and open source?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes, the core desktop application and the 5 default 3D skins are completely free under the MIT open source license. You only need your own API key for language models (OpenCode Go, OpenRouter, Claude, or local Ollama), billed directly at cost by the model provider."
+        "text": "Yes, the core desktop application and the 5 default 3D skins are free under the MIT open source license. You choose your own language model provider (local models via Ollama or LM Studio, or cloud APIs like OpenCode Go, OpenRouter, or Claude)."
       }
     },
     {
@@ -74,7 +74,7 @@
       "name": "Does it listen to my microphone constantly?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The microphone is active to detect the wake word 'Jimy', but audio processing happens 100% locally on your machine via Whisper. No raw audio data is ever transmitted over the Internet."
+        "text": "The microphone is active to detect the wake word 'Jimy', while audio processing runs locally on your machine via Whisper. Raw audio data never leaves your computer."
       }
     },
     {
@@ -233,7 +233,7 @@
       <article class="tile half reveal">
         <span class="tag mono">mcp · skills</span>
         <h3>He learns new skills</h3>
-        <p>Plug in Model Context Protocol servers to give him custom tools (<a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">MCP Windows developer guide</a>). When a workflow succeeds, he saves it as an evolving skill.</p>
+        <p>Plug in Model Context Protocol servers to give him custom tools (<a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">MCP Windows developer guide (FR)</a>). When a workflow succeeds, he saves it as an evolving skill.</p>
       </article>
 
       <article class="tile half reveal">
@@ -296,7 +296,7 @@
     <!-- Defender Notice & PowerShell Quick Box -->
     <aside class="defender reveal" id="defender" aria-labelledby="t-defender-en">
       <h3 id="t-defender-en">Windows Defender blocking the installer? It's temporary: SignPath certification in progress.</h3>
-      <p>Jimy is <b>100% free and open source</b> (verifiable code on <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>). Our official code signing certification is currently being processed by <a href="https://signpath.org">SignPath Foundation</a> (see our <a href="/code-signing.html">code signing policy</a>). Until our cryptographic key is assigned, Windows SmartScreen displays a blue cautionary screen because the executable is new.</p>
+      <p>Jimy is a <b>free and open source</b> project (auditable code on <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>; free usage with local models or your own API key). Our official code signing certification is currently being processed by <a href="https://signpath.org">SignPath Foundation</a> (see our <a href="/code-signing.html">code signing policy</a>). Until our cryptographic key is assigned, Windows SmartScreen displays a blue cautionary screen because the executable is new.</p>
       
       <!-- PowerShell Quick Box -->
       <div class="ps-quickbox" style="background:#05070f;border:1px solid rgba(255,106,77,.45);border-radius:14px;padding:16px 20px;margin:20px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
@@ -339,7 +339,7 @@
         <h2 class="section-title reveal">Frequently asked questions about Jimy.</h2>
       </div>
       <div class="reveal">
-        <details><summary>Is it really free?</summary><p>The desktop app and five default skins are 100% free under the MIT open source license. You only pay for your own language model token usage with your provider (OpenCode Go, OpenRouter, Claude, or free local models via Ollama).</p></details>
+        <details><summary>Is it really free?</summary><p>The desktop app and five default skins are free under the MIT open source license. You only pay your language model provider if you use a paid cloud API (OpenCode Go, OpenRouter, Claude), or run free local models via Ollama / LM Studio.</p></details>
         <details><summary>Does it listen to me continuously?</summary><p>The microphone listens locally for the wake word “Jimy”. All audio processing happens on your machine via Whisper: raw audio never leaves your computer.</p></details>
         <details><summary>What hardware is needed?</summary><p>Windows 10 or 11, 64-bit. Jimy is tested and runs smoothly on a standard laptop with 16 GB of RAM, without requiring a dedicated graphics card.</p></details>
         <details><summary>Why does Windows show a security warning?</summary><p>The installer is awaiting certification from SignPath Foundation (<a href="/code-signing.html">Code signing policy</a>). In the meantime, executables built via GitHub Actions trigger SmartScreen simply due to novelty. Follow our unblock guide: <a href="#defender">see here</a>.</p></details>
@@ -347,6 +347,9 @@
         <details><summary>How do I activate a premium skin?</summary><p>Once the store opens, you will receive a license key after purchase. In the app, navigate to the Skin tab → “Premium Skins”, paste your key and click Activate. The skin downloads automatically.</p></details>
       </div>
     </div>
+    <p class="reveal" style="margin-top:28px;text-align:center;color:var(--ink-dim);font-size:15px">
+      Go further: explore our <a href="/en/guides/" style="color:var(--coral)">Windows AI guides</a> or read how to set up a <a href="/en/guides/jarvis-ai-assistant-for-pc.html" style="color:var(--coral)">Jarvis AI assistant for PC</a>.
+    </p>
   </div>
 </section>
 

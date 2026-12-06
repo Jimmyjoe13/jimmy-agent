@@ -11,6 +11,6 @@ Format d'une entrée (la plus récente en bas) :
 
 ## Entrées
 
-- 2026-11-24 · optimisation · /guides/serveurs-mcp-windows-local.html · page antérieure à la charte (pas de hreflang, pas de FAQ balisée, promesse « 100 % hors-ligne ») · mise au gabarit + version EN, et retirer « 100 % hors-ligne »
-- 2026-11-24 · optimisation · notes de version /nouveautes/ et /en/news/ · ne ciblent aucune requête · ajouter un lien vers le guide le plus proche dans chaque note
+- 2026-11-24 · optimisation · /guides/serveurs-mcp-windows-local.html · page antérieure à la charte (pas de hreflang, pas de FAQ balisée, promesse « 100 % hors-ligne ») · **Partiel le 2026-12-06** : gabarit GEO (`<p class="reponse">`, `FAQPage`, tableau) et retrait « 100 % hors-ligne » faits ; reste la version EN (P2)
+- 2026-11-24 · optimisation · notes de version /nouveautes/ et /en/news/ · ne ciblent aucune requête · **Fait le 2026-12-06** : liens vers `/guides/`, `/en/guides/`, S01 et `BreadcrumbList` EN ajoutés
 - 2026-11-24 · nouvelle page · « windows 11 cortana replacement » (EN) · suggestions Google + presse 2023 seulement · couverte par S02 ; page dédiée si S02 reçoit des impressions sur « cortana »

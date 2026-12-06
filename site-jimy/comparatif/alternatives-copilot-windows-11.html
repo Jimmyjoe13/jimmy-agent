@@ -31,7 +31,7 @@
   "description": "Guide comparatif complet des meilleures solutions open source et locales pour remplacer Microsoft Copilot sur PC Windows en 2026.",
   "image": "https://jimy-agent.me/assets/og.png",
   "datePublished": "2026-10-22T19:30:00+02:00",
-  "dateModified": "2026-10-22T19:30:00+02:00",
+  "dateModified": "2026-12-06T10:00:00+01:00",
   "author": {
     "@type": "Person",
     "name": "Jimmyjoe13",
@@ -68,8 +68,8 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Comparatifs",
-      "item": "https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html"
+      "name": "Guides",
+      "item": "https://jimy-agent.me/guides/"
     },
     {
       "@type": "ListItem",
@@ -100,7 +100,7 @@
       "name": "Quelle est la meilleure alternative gratuite et open source à Copilot ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Jimy est la solution la plus complète pour Windows : gratuit, open source (licence MIT), doté d'une reconnaissance vocale Whisper 100% locale, sans télémétrie, et extensible via le standard universel Model Context Protocol (MCP)."
+        "text": "Jimy est une alternative open source pour Windows (licence MIT), dotée d'une reconnaissance vocale Whisper locale, sans télémétrie, extensible via le standard Model Context Protocol (MCP) et utilisable avec un modèle local gratuit ou une clé API."
       }
     },
     {
@@ -108,7 +108,7 @@
       "name": "Existe-t-il des assistants IA capables de fonctionner sans connexion Internet ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Avec des outils comme Jimy couplé à un serveur d'inférence local (Ollama ou LM Studio) et Whisper.cpp, votre reconnaissance vocale et vos requêtes IA s'exécutent intégralement sur votre machine sans qu'aucun paquet ne quitte votre réseau."
+        "text": "Oui. En couplant Jimy à un serveur d'inférence local comme Ollama ou LM Studio et au moteur vocal local whisper.cpp, la dictée et le traitement des requêtes restent sur ta machine sans passer par le cloud."
       }
     }
   ]
@@ -122,7 +122,7 @@
 .breadcrumb a:hover { color: var(--coral); }
 .badge-tech { display: inline-block; background: rgba(255, 106, 77, 0.12); color: var(--coral); border: 1px solid rgba(255, 106, 77, 0.3); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 99px; margin-bottom: 14px; }
 .meta-article { color: var(--ink-mute); font-size: 14px; margin-bottom: 32px; font-family: var(--mono); }
-.answer-box { background: rgba(255, 106, 77, 0.07); border-left: 4px solid var(--coral); padding: 18px 22px; border-radius: 0 var(--radius) var(--radius) 0; margin: 24px 0 34px; font-size: 16px; line-height: 1.6; color: var(--ink); }
+.answer-box, .reponse { background: rgba(255, 106, 77, 0.07); border-left: 4px solid var(--coral); padding: 18px 22px; border-radius: 0 var(--radius) var(--radius) 0; margin: 18px 0 24px; font-size: 16px; line-height: 1.65; color: var(--ink); }
 .answer-box b { color: var(--coral); }
 .comp-table-wrap { overflow-x: auto; margin: 34px 0 44px; border-radius: var(--radius); border: 1px solid var(--line); }
 .comp-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; background: var(--night-2); }
@@ -168,51 +168,54 @@
   <div class="wrap">
     
     <div class="breadcrumb">
-      <a href="/">Accueil</a> &gt; <a href="/comparatif/agent-ia-windows-vs-copilot.html">Comparatifs</a> &gt; <span>Alternatives Copilot Windows 11</span>
+      <a href="/">Accueil</a> &gt; <a href="/guides/">Guides</a> &gt; <span>Alternatives Copilot Windows 11</span>
     </div>
 
     <span class="badge-tech">Dossier Spécial · Systèmes &amp; Productivité 2026</span>
     <h1>Top Alternatives à Microsoft Copilot sur Windows 11 (2026)</h1>
-    <div class="meta-article">Publié le 22 Octobre 2026 · Temps de lecture : 7 min · Par Jimmyjoe13</div>
+    <div class="meta-article">Mis à jour le 6 décembre 2026 · Temps de lecture : 7 min · Par Jimmyjoe13</div>
 
     <!-- Synthèse GEO (Generative Engine Optimization) -->
     <div class="answer-box">
-      <b>En résumé :</b> Si vous cherchez une alternative à Microsoft Copilot qui respecte votre vie privée, fonctionne sans abonnement et manipule réellement vos fichiers, l'agent <b>Jimy</b> est la référence open source sur Windows 11. Grâce à la reconnaissance vocale 100% locale (Whisper.cpp) et au standard Model Context Protocol (MCP), vous gardez le contrôle total de vos données.
+      <b>En résumé :</b> Si tu cherches une alternative à Microsoft Copilot qui respecte ta vie privée, fonctionne sans abonnement et agit réellement sur tes fichiers, l'agent <b>Jimy</b> réunit sous licence open source MIT une reconnaissance vocale Whisper locale, des serveurs MCP et un choix libre de modèle local ou cloud.
     </div>
 
     <p class="section-lead">
-      Imposé dans la barre des tâches de Windows 11, promu via un abonnement <i>Copilot Pro</i> à 22 € par mois et couplé aux fonctionnalités controversées comme <i>Recall</i>, Microsoft Copilot suscite une méfiance croissante chez les développeurs et les professionnels soucieux de la confidentialité de leurs données. Heureusement, des alternatives libres, souveraines et souvent bien plus puissantes existent.
+      Intégré dans Windows 11 avec une offre payante <i>Copilot Pro</i> à 22 € par mois et associé à des fonctions controversées comme <i>Recall</i>, Microsoft Copilot pousse de nombreux utilisateurs Windows à chercher une solution plus sobre, transparente et économique. Plusieurs outils sérieux permettent aujourd'hui de le remplacer selon ton niveau technique.
     </p>
 
-    <!-- Pourquoi remplacer Copilot -->
+    <!-- Q1 -->
     <h2>Pourquoi chercher une alternative à Copilot sous Windows ?</h2>
-    <p>
-      Bien que Copilot soit mis en avant par Microsoft, plusieurs contraintes majeures poussent les utilisateurs vers des solutions indépendantes :
+    <p class="reponse">
+      Trois raisons reviennent chez les utilisateurs Windows : le coût de l'abonnement Copilot Pro à 22 € par mois, l'envoi des commandes vocales et du contexte vers les serveurs cloud de Microsoft, et l'impossibilité d'automatiser librement les dossiers locaux ou de connecter ses propres outils via un standard ouvert.
     </p>
     <ul>
-      <li><b>Télémétrie et fuite de contexte :</b> Chaque commande vocale et chaque document partagé transite par les serveurs distants d'Azure et OpenAI. Pour les données d'entreprise ou les projets personnels confidentiels, ce modèle cloud est un risque inacceptable.</li>
-      <li><b>Coût mensuel récurrent :</b> Pour débloquer la réactivité des meilleurs modèles, Microsoft impose un abonnement Copilot Pro à plus de 260 € par an, alors que les modèles open source récents tournent aujourd'hui nativement sur PC.</li>
-      <li><b>Impossibilité d'agir sur l'OS :</b> Copilot reste principalement un chatbot web enfermé dans un volet Edge. Il ne sait ni exécuter des commandes système précises, ni piloter des outils locaux via des connecteurs universels.</li>
+      <li><b>Maîtrise des données :</b> chaque requête vocale vers un assistant cloud transite par des serveurs distants. Choisir un outil ouvert permet de garder l'audio vocal et les préférences sur le PC, voire tout le traitement en local avec Ollama ou LM Studio.</li>
+      <li><b>Maîtrise du budget :</b> plutôt qu'un abonnement mensuel figé, une application gratuite branchée à un modèle local ou payée à l'usage réel évite de payer pour un usage occasionnel.</li>
+      <li><b>Actions concrètes sur le PC :</b> au lieu de rester bloqué dans un volet de chat web, un agent de bureau sait trier des fichiers, lancer des commandes ou piloter son propre navigateur après ton accord explicite.</li>
     </ul>
 
-    <!-- Tableau Comparatif -->
-    <h2>Tableau Comparatif des Meilleures Alternatives en 2026</h2>
+    <!-- Q2 -->
+    <h2>Quelle alternative à Copilot protège le mieux tes données ?</h2>
+    <p class="reponse">
+      Les alternatives les plus respectueuses de la vie privée sont celles dont le code source est vérifiable, sans compte obligatoire ni télémétrie, et capables de tourner avec des modèles locaux. Jimy garde l'audio vocal et la mémoire en local, tandis que Jan AI et LM Studio exécutent directement des modèles GGUF sur ta machine.
+    </p>
     <div class="comp-table-wrap">
       <table class="comp-table">
         <thead>
           <tr>
             <th>Solution</th>
-            <th>Modèle Économique</th>
-            <th>Vie Privée / Local</th>
-            <th>Interaction Vocale</th>
+            <th>Modèle économique</th>
+            <th>Vie privée / Local</th>
+            <th>Interaction vocale</th>
             <th>Extensibilité</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <td class="feature highlight">🦊 Jimy Agent</td>
-            <td class="highlight"><span class="tag-ok">Gratuit &amp; Open Source</span></td>
-            <td class="highlight"><span class="tag-ok">✓ 100% Local (Zéro télémétrie)</span></td>
+            <td class="highlight"><span class="tag-ok">Appli gratuite &amp; MIT</span></td>
+            <td class="highlight"><span class="tag-ok">✓ Local possible (Zéro télémétrie)</span></td>
             <td class="highlight"><span class="tag-ok">✓ Whisper local</span></td>
             <td class="highlight"><span class="tag-ok">✓ Standard MCP</span></td>
           </tr>
@@ -240,16 +243,22 @@
           <tr>
             <td class="feature">🟦 Microsoft Copilot</td>
             <td><span class="tag-warn">22 € / mois (Pro)</span></td>
-            <td><span class="tag-no">✗ Télémétrie intensive</span></td>
+            <td><span class="tag-no">✗ Cloud Microsoft</span></td>
             <td><span class="tag-warn">⚠ Voix Cloud Azure</span></td>
-            <td><span class="tag-no">✗ Plugins bridés</span></td>
+            <td><span class="tag-no">✗ Plugins fermés</span></td>
           </tr>
         </tbody>
       </table>
     </div>
+    <p>
+      En lecture honnête : Jan AI et LM Studio conviennent très bien si tu cherches uniquement une fenêtre de discussion ou un serveur d'inférence local. Jimy prend l'avantage dès que tu veux un compagnon vocal capable d'agir sur Windows, à condition d'accepter un fournisseur de modèle (local via LM Studio/Ollama ou en ligne) et un installeur encore en cours de signature chez SignPath.
+    </p>
 
-    <!-- Revue Détaillée des Alternatives -->
-    <h2>Le Top 3 des Alternatives Détectées pour Windows 11</h2>
+    <!-- Q3 -->
+    <h2>Comment choisir entre Jimy, Jan AI et LM Studio sur Windows 11 ?</h2>
+    <p class="reponse">
+      Tout dépend de ton usage : choisis LM Studio pour exposer des modèles locaux avec contrôle GPU, Jan AI pour discuter simplement avec des LLM téléchargés en un clic, ou Jimy si tu recherches un agent vocal qui manipule fichiers et navigateur sur ton bureau Windows.
+    </p>
 
     <div class="card-grid">
       
@@ -259,29 +268,29 @@
           <div class="tag-type">Le Choix N°1 · Bureau &amp; Agentique</div>
           <h3>Jimy — L'Agent de Bureau Autonome</h3>
           <p>
-            Conçu en Rust pour être ultra-léger sur Windows 10 et 11, Jimy est la seule alternative qui combine un compagnon 3D vivant sur le bureau, une reconnaissance vocale Whisper 100% locale et le protocole MCP.
+            Conçu en Rust, Tauri et Godot pour rester léger sur Windows 10 et 11, Jimy combine un compagnon 3D vivant sur le bureau, une reconnaissance vocale Whisper locale et le protocole MCP.
           </p>
           <ul>
-            <li><span class="tag-ok">✓</span> Ne consomme aucune ressource en tâche de fond.</li>
-            <li><span class="tag-ok">✓</span> Connectez vos propres clés (Claude, DeepSeek, Ollama).</li>
-            <li><span class="tag-ok">✓</span> Automatisation système, manipulation de fichiers, navigation web.</li>
+            <li><span class="tag-ok">✓</span> Cinq skins 3D gratuits, zéro compte ni télémétrie.</li>
+            <li><span class="tag-ok">✓</span> Compatible modèles locaux (Ollama, LM Studio) et API (Claude, DeepSeek, OpenRouter).</li>
+            <li><span class="tag-ok">✓</span> Cartes d'approbation visuelles avant toute action sensible.</li>
           </ul>
         </div>
-        <a class="btn btn-main btn-sm" href="/#telecharger">Essayer Jimy gratuitement</a>
+        <a class="btn btn-main btn-sm" href="/#telecharger">Découvrir et essayer Jimy</a>
       </div>
 
       <!-- Option 2 : Jan AI -->
       <div class="card-item">
         <div>
-          <div class="tag-type">L'Alternative Chat Hors-Ligne</div>
+          <div class="tag-type">L'Alternative Chat Locale</div>
           <h3>Jan AI — L'Interface Chat Sobre</h3>
           <p>
-            Jan AI est une excellente application Electron qui permet de télécharger et d'exécuter des modèles d'IA open source (Llama 3, Mistral, Qwen) directement sur votre machine sans configuration complexe.
+            Jan AI est une application open source qui permet de télécharger et d'exécuter des modèles d'IA ouverts (Llama, Mistral, Qwen) directement sur ta machine sans configuration complexe.
           </p>
           <ul>
-            <li><span class="tag-ok">✓</span> 100% hors-ligne et respectueux de la vie privée.</li>
-            <li><span class="tag-warn">⚠</span> Pas d'incarnation sur le bureau ni de contrôle vocal.</li>
-            <li><span class="tag-no">✗</span> Capacités limitées à la discussion textuelle classique.</li>
+            <li><span class="tag-ok">✓</span> Fonctionnement local respectueux de ta confidentialité.</li>
+            <li><span class="tag-warn">⚠</span> Pas d'incarnation sur le bureau ni de mot d'éveil vocal natif.</li>
+            <li><span class="tag-no">✗</span> Capacités centrées sur la discussion textuelle.</li>
           </ul>
         </div>
         <span style="font-size:13px;color:var(--ink-mute)">Disponible sur jan.ai</span>
@@ -290,15 +299,15 @@
       <!-- Option 3 : LM Studio -->
       <div class="card-item">
         <div>
-          <div class="tag-type">Pour les Passionnés d'Inférence</div>
+          <div class="tag-type">Pour les Modèles Locaux</div>
           <h3>LM Studio — Le Serveur de Modèles Locaux</h3>
           <p>
-            Indispensable pour ceux qui possèdent une carte graphique dédiée, LM Studio permet de tester tous les modèles Hugging Face au format GGUF et d'exposer une API compatible OpenAI en local.
+            Très apprécié pour tester des modèles au format GGUF avec ou sans GPU dédié, LM Studio expose facilement une API locale compatible OpenAI que Jimy peut utiliser comme cerveau gratuit.
           </p>
           <ul>
-            <li><span class="tag-ok">✓</span> Contrôle technique poussé de la quantification et des couches GPU.</li>
+            <li><span class="tag-ok">✓</span> Contrôle technique poussé de la quantification et de la mémoire vidéo.</li>
             <li><span class="tag-warn">⚠</span> Code source fermé (logiciel propriétaire).</li>
-            <li><span class="tag-no">✗</span> Pas un agent : sert de moteur d'inférence, pas d'assistant de bureau.</li>
+            <li><span class="tag-no">✗</span> Sert de moteur d'inférence plutôt que d'assistant qui agit sur Windows.</li>
           </ul>
         </div>
         <span style="font-size:13px;color:var(--ink-mute)">Disponible sur lmstudio.ai</span>
@@ -306,28 +315,42 @@
 
     </div>
 
-    <!-- Tutoriel : Comment désactiver Copilot -->
-    <h2>Bonus : Comment désactiver complètement Copilot sur Windows 11</h2>
+    <!-- Q4 -->
+    <h2>Comment désactiver complètement Copilot sur Windows 11 ?</h2>
+    <p class="reponse">
+      Tu peux masquer l'icône Copilot depuis les paramètres de la barre des tâches, ou le désactiver au niveau système sur Windows 11 Pro et Enterprise via l'Éditeur de stratégie de groupe locale (gpedit.msc) sous Composants Windows → Windows Copilot, puis en redémarrant ton ordinateur.
+    </p>
     <div class="steps-box">
       <h3>Méthode rapide via les Stratégies de Groupe (Windows 11 Pro / Enterprise) :</h3>
       <ol>
-        <li>Appuyez sur <code>Win + R</code>, tapez <code>gpedit.msc</code> et appuyez sur Entrée.</li>
-        <li>Naviguez vers : <code>Configuration utilisateur → Modèles d'administration → Composants Windows → Windows Copilot</code>.</li>
-        <li>Double-cliquez sur la politique <b>Désactiver Windows Copilot</b>.</li>
-        <li>Cochez <b>Activé</b>, cliquez sur <b>Appliquer</b> puis sur <b>OK</b>.</li>
-        <li>Redémarrez votre PC : l'icône et les processus d'arrière-plan de Copilot sont définitivement désactivés.</li>
+        <li>Appuie sur <code>Win + R</code>, tape <code>gpedit.msc</code> et valide avec Entrée.</li>
+        <li>Ouvre : <code>Configuration utilisateur → Modèles d'administration → Composants Windows → Windows Copilot</code>.</li>
+        <li>Double-clique sur la stratégie <b>Désactiver Windows Copilot</b>.</li>
+        <li>Coche <b>Activé</b>, clique sur <b>Appliquer</b> puis sur <b>OK</b>.</li>
+        <li>Redémarre ton PC : l'icône et le volet Copilot disparaissent de Windows 11.</li>
       </ol>
     </div>
 
+    <!-- FAQ visible alignée avec FAQPage -->
+    <section id="faq" style="margin:36px 0">
+      <h2>Questions fréquentes</h2>
+      <h3>Peut-on désactiver Microsoft Copilot sur Windows 11 ?</h3>
+      <p>Oui, Copilot peut être masqué de la barre des tâches dans Paramètres → Personnalisation → Barre des tâches, ou désactivé complètement via l'Éditeur de stratégie de groupe locale (gpedit.msc) ou le Registre Windows.</p>
+      <h3>Quelle est la meilleure alternative gratuite et open source à Copilot ?</h3>
+      <p>Jimy est une alternative open source pour Windows (licence MIT), dotée d'une reconnaissance vocale Whisper locale, sans télémétrie, extensible via le standard Model Context Protocol (MCP) et utilisable avec un modèle local gratuit ou une clé API.</p>
+      <h3>Existe-t-il des assistants IA capables de fonctionner sans connexion Internet ?</h3>
+      <p>Oui. En couplant Jimy à un serveur d'inférence local comme Ollama ou LM Studio et au moteur vocal local whisper.cpp, la dictée et le traitement des requêtes restent sur ta machine sans passer par le cloud.</p>
+    </section>
+
     <!-- Liens connexes -->
     <p style="margin-top:30px;font-size:15px;color:var(--ink-dim)">
-      💡 <b>Pour aller plus loin :</b> Consultez également notre <a href="/comparatif/agent-ia-windows-vs-copilot.html" style="color:var(--coral)">comparatif technique Jimy vs Copilot vs Claude Computer Use</a> ainsi que notre <a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">tutoriel pas-à-pas pour brancher des serveurs MCP sur Windows</a>.
+      💡 <b>À lire aussi :</b> parcours <a href="/guides/" style="color:var(--coral)">tous nos guides Windows</a>, notre guide pour avoir un <a href="/guides/assistant-ia-comme-jarvis-pc.html" style="color:var(--coral)">assistant IA comme Jarvis sur PC</a>, le <a href="/comparatif/agent-ia-windows-vs-copilot.html" style="color:var(--coral)">comparatif Jimy vs Copilot vs Claude Computer Use</a> et le <a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">tutoriel pour brancher des serveurs MCP sur Windows</a>.
     </p>
 
     <!-- Call To Action -->
     <div class="cta-box">
-      <h3>Passez à un agent IA qui respecte votre bureau et vos données</h3>
-      <p>Téléchargez Jimy pour Windows. Open source, prêt à l'emploi et garanti sans télémétrie.</p>
+      <h3>Passe à un agent IA qui respecte votre bureau et vos données</h3>
+      <p>Installeur Windows gratuit et open source, reconnaissance vocale locale et choix libre du modèle IA.</p>
       <a class="btn btn-main" href="https://github.com/Jimmyjoe13/jimmy-agent/releases/latest/download/Jimy-setup.exe" data-track="download">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
         Télécharger Jimy pour Windows 10/11 (Gratuit)

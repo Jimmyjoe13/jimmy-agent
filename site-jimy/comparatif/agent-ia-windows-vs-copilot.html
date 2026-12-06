@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jimy vs Copilot vs Claude : Quel Agent IA sur Windows (2026) ?</title>
+<title>Jimy vs Copilot vs Claude : quel agent IA Windows (2026)</title>
 <meta name="description" content="Comparatif 2026 entre Jimy, Microsoft Copilot et Claude Computer Use : vie privée, Whisper local, serveurs MCP et coût. Quel agent choisir pour Windows ?">
 <link rel="canonical" href="https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html">
+<link rel="alternate" hreflang="fr" href="https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html">
+<link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html">
 <meta name="theme-color" content="#0a0e1c">
 <link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
@@ -15,7 +17,7 @@
 <!-- Open Graph / Réseaux sociaux -->
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html">
-<meta property="og:title" content="Jimy vs Copilot vs Claude : Quel Agent IA sur Windows (2026) ?">
+<meta property="og:title" content="Jimy vs Copilot vs Claude : quel agent IA Windows (2026)">
 <meta property="og:description" content="Comparatif 2026 entre Jimy, Microsoft Copilot et Claude Computer Use : vie privée, Whisper local, serveurs MCP et coût. Quel agent choisir pour Windows ?">
 <meta property="og:image" content="https://jimy-agent.me/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +31,7 @@
   "description": "Analyse comparative détaillée entre l'agent open source Jimy, Microsoft Copilot Windows et Claude Computer Use sur 5 critères clés : vie privée, télémétrie, extensibilité MCP, coût et ergonomie desktop.",
   "image": "https://jimy-agent.me/assets/og.png",
   "datePublished": "2026-10-17T16:00:00+02:00",
-  "dateModified": "2026-10-17T16:00:00+02:00",
+  "dateModified": "2026-12-06T10:00:00+01:00",
   "author": {
     "@type": "Person",
     "name": "Jimmyjoe13",
@@ -66,14 +68,48 @@
     {
       "@type": "ListItem",
       "position": 2,
-      "name": "Comparatifs",
-      "item": "https://jimy-agent.me/comparatif/"
+      "name": "Guides",
+      "item": "https://jimy-agent.me/guides/"
     },
     {
       "@type": "ListItem",
       "position": 3,
       "name": "Jimy vs Copilot vs Claude Computer Use",
       "item": "https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html"
+    }
+  ]
+}
+</script>
+
+<!-- FAQ Schema.org -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Quelle différence principale entre Jimy et Microsoft Copilot sur Windows ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Microsoft Copilot reste centré sur le cloud Azure et les applications Microsoft 365 avec un abonnement Pro payant. Jimy est une application Windows open source sous licence MIT avec détection vocale locale Whisper, serveurs MCP et validation avant toute action engageante."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jimy fonctionne-t-il avec Claude ou un modèle local gratuit ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Tu branches librement ton propre fournisseur compatible OpenAI, comme OpenCode Go, OpenRouter, Claude ou DeepSeek, ou un serveur local gratuit via Ollama ou LM Studio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Pourquoi utiliser Jimy plutôt que Claude Computer Use en direct ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Claude Computer Use nécessite souvent un environnement technique de type conteneur et enchaîne de nombreuses captures d'écran par API. Jimy vit directement sur ton bureau Windows, se pilote à la voix en local et expose des outils précis via MCP."
+      }
     }
   ]
 }
@@ -86,6 +122,7 @@
 .breadcrumb a:hover { color: var(--coral); }
 .badge-tech { display: inline-block; background: rgba(255, 106, 77, 0.12); color: var(--coral); border: 1px solid rgba(255, 106, 77, 0.3); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 99px; margin-bottom: 14px; }
 .meta-article { color: var(--ink-mute); font-size: 14px; margin-bottom: 32px; font-family: var(--mono); }
+.reponse { background: rgba(255, 106, 77, 0.07); border-left: 4px solid var(--coral); padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink) !important; margin: 16px 0 22px; line-height: 1.65; }
 .comp-table-wrap { overflow-x: auto; margin: 34px 0 44px; border-radius: var(--radius); border: 1px solid var(--line); }
 .comp-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; background: var(--night-2); }
 .comp-table th, .comp-table td { padding: 16px 18px; border-bottom: 1px solid var(--line); }
@@ -123,19 +160,22 @@
   <div class="wrap">
     
     <div class="breadcrumb">
-      <a href="/">Accueil</a> &gt; <span>Comparatifs</span> &gt; <span>Jimy vs Copilot vs Claude Computer Use</span>
+      <a href="/">Accueil</a> &gt; <a href="/guides/">Guides</a> &gt; <span>Jimy vs Copilot vs Claude Computer Use</span>
     </div>
 
     <span class="badge-tech">Benchmark &amp; Analyse Technique 2026</span>
     <h1>Jimy vs Copilot vs Claude Computer Use : Quel Agent IA pour Windows ?</h1>
-    <div class="meta-article">Publié le 17 Octobre 2026 · Temps de lecture : 6 min · Par Jimmyjoe13</div>
+    <div class="meta-article">Mis à jour le 6 décembre 2026 · Temps de lecture : 7 min · Par Jimmyjoe13</div>
 
     <p class="section-lead">
-      L'année 2026 marque l'avènement des agents autonomes capables d'interagir directement avec nos systèmes d'exploitation. Alors que Microsoft intègre massivement <b>Copilot</b> dans Windows 11 et qu'Anthropic pousse son API <b>Claude Computer Use</b>, une alternative résolument privée et open source émerge : <b>Jimy</b>.
+      Alors que Microsoft pousse <b>Copilot</b> dans Windows 11 et qu'Anthropic propose son API <b>Claude Computer Use</b> pour les développeurs, une alternative open source pensée directement pour ton bureau Windows émerge : <b>Jimy</b>. Comparatif factuel sur la vie privée, la voix locale, les outils MCP et le coût réel.
     </p>
 
-    <!-- Tableau Comparatif Synthétique -->
-    <h2>Face-à-Face : Tableau Comparatif Global</h2>
+    <!-- Q1 -->
+    <h2>Jimy, Copilot ou Claude : quel agent choisir selon ton usage ?</h2>
+    <p class="reponse">
+      Choisis Copilot si ton entreprise paie déjà Microsoft 365, Claude Computer Use pour automatiser un environnement de test par captures d'écran via API, ou Jimy si tu veux un agent Windows open source piloté à la voix locale, sans compte ni télémétrie, extensible via des serveurs MCP.
+    </p>
     <div class="comp-table-wrap">
       <table class="comp-table">
         <thead>
@@ -149,56 +189,59 @@
         <tbody>
           <tr>
             <td class="feature">Reconnaissance vocale</td>
-            <td class="highlight"><span class="tag-ok">✓ 100% Locale</span> (Whisper.cpp)</td>
+            <td class="highlight"><span class="tag-ok">✓ Whisper locale</span> (whisper.cpp)</td>
             <td><span class="tag-no">✗ Cloud Microsoft</span> (Streaming Azure)</td>
             <td><span class="tag-no">✗ Aucune voix native</span> (Texte/API)</td>
           </tr>
           <tr>
             <td class="feature">Télémétrie &amp; Données privées</td>
             <td class="highlight"><span class="tag-ok">✓ Zéro télémétrie</span> (Stockage local)</td>
-            <td><span class="tag-no">✗ Télémétrie intensive</span> (Recall / Cloud)</td>
-            <td><span class="tag-warn">⚠ Conservation 30j</span> (Logs Anthropic)</td>
+            <td><span class="tag-no">✗ Télémétrie cloud</span> (Compte requis)</td>
+            <td><span class="tag-warn">⚠ Conservation logs API</span></td>
           </tr>
           <tr>
             <td class="feature">Extensibilité &amp; Protocoles</td>
             <td class="highlight"><span class="tag-ok">✓ Standard MCP</span> (Serveurs &amp; Skills)</td>
-            <td><span class="tag-no">✗ Plugins fermés</span> (Store Microsoft)</td>
-            <td><span class="tag-warn">⚠ Scripting bash / API</span> (Custom)</td>
+            <td><span class="tag-no">✗ Plugins Microsoft</span></td>
+            <td><span class="tag-warn">⚠ Scripting bash / API</span></td>
           </tr>
           <tr>
             <td class="feature">Modèle économique &amp; Coût</td>
-            <td class="highlight"><span class="tag-ok">✓ Gratuit &amp; Open Source</span> (MIT)</td>
+            <td class="highlight"><span class="tag-ok">✓ Appli gratuite MIT</span> (Modèle local ou clé API)</td>
             <td><span class="tag-warn">⚠ 22 € / mois</span> (Abonnement Pro)</td>
-            <td><span class="tag-no">✗ Facturation par screenshot</span> (Élevée)</td>
+            <td><span class="tag-no">✗ Facturation par capture API</span></td>
           </tr>
           <tr>
             <td class="feature">Ergonomie &amp; Présence bureau</td>
             <td class="highlight"><span class="tag-ok">✓ Compagnon 3D réactif</span> (Non intrusif)</td>
-            <td><span class="tag-warn">⚠ Barre latérale fixe</span> (Edge / Taskbar)</td>
-            <td><span class="tag-no">✗ Environnement headless</span> (Docker)</td>
+            <td><span class="tag-warn">⚠ Barre latérale fixe</span></td>
+            <td><span class="tag-no">✗ Environnement conteneurisé</span></td>
           </tr>
           <tr>
             <td class="feature">Fournisseurs de modèles</td>
-            <td class="highlight"><span class="tag-ok">✓ Universel</span> (OpenCode Go, OpenRouter, Claude, DeepSeek)</td>
-            <td><span class="tag-no">✗ OpenAI uniquement</span> (Modèles bridés)</td>
-            <td><span class="tag-no">✗ Claude 3.5 Sonnet seul</span></td>
+            <td class="highlight"><span class="tag-ok">✓ Au choix</span> (Ollama, LM Studio, OpenCode Go, OpenRouter, Claude, DeepSeek)</td>
+            <td><span class="tag-no">✗ Écosystème Microsoft</span></td>
+            <td><span class="tag-no">✗ Modèles Anthropic seuls</span></td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <!-- Les 5 Piliers d'Analyse -->
-    <h2>Les 5 Piliers d'Analyse Objective</h2>
+    <!-- Q2 -->
+    <h2>Quelles différences sur la vie privée, la voix locale et l'extensibilité MCP ?</h2>
+    <p class="reponse">
+      La principale différence réside dans l'architecture : Copilot centralise voix et requêtes sur Azure, Claude Computer Use envoie des captures d'écran continues à l'API Anthropic, tandis que Jimy traite l'audio du microphone en local via whisper.cpp et connecte tes outils locaux par serveurs MCP sous contrôle visuel.
+    </p>
 
     <!-- Pilier 1 -->
     <div class="pillar-box">
       <h3>1. Respect de la vie privée : Whisper local vs Écoute Cloud</h3>
       <p>
         La promesse d'un assistant vocal de bureau repose sur sa capacité d'écoute passive (le mot d'éveil). 
-        <b>Microsoft Copilot</b> diffuse les paquets audio vers l'infrastructure cloud Azure pour transcription, ce qui soulève des réticences majeures en entreprise et chez les particuliers soucieux de la confidentialité de leurs échanges oraux.
+        <b>Microsoft Copilot</b> diffuse les paquets audio vers l'infrastructure cloud Azure pour transcription, ce qui soulève des réticences en entreprise et chez les particuliers soucieux de leurs échanges oraux.
       </p>
       <p>
-        <b>Jimy</b> intègre directement le moteur d'inférence C++ <code>whisper.cpp</code> optimisé pour Windows x64. L'audio capté par ton microphone reste cantonné à ta mémoire vive locale : le flux binaire ne quitte jamais ton PC. <b>Claude Computer Use</b>, quant à lui, est purement textuel et n'offre aucune interface vocale native.
+        <b>Jimy</b> intègre directement le moteur C++ <code>whisper.cpp</code> optimisé pour Windows 64 bits. L'audio capté par ton microphone reste traité localement sur ta machine : le flux audio ne quitte jamais ton PC. <b>Claude Computer Use</b> reste purement textuel et sans interface vocale native.
       </p>
     </div>
 
@@ -206,63 +249,71 @@
     <div class="pillar-box">
       <h3>2. Télémétrie et Souveraineté : Pas de compte, pas de traçage</h3>
       <p>
-        Avec le déploiement controversé de <i>Windows Recall</i> et l'intégration profonde de Copilot dans l'explorateur Windows, Microsoft indexe l'activité applicative et bureautique des utilisateurs sur ses serveurs.
-      </p>
-      <p>
-        À l'opposé, Jimy applique une politique de souveraineté radicale :
+        Contrairement aux écosystèmes qui exigent un compte en ligne et synchronisent ton activité, Jimy s'installe sans inscription :
       </p>
       <ul>
-        <li><b>Aucun compte utilisateur :</b> pas d'email, pas de numéro de téléphone requis.</li>
-        <li><b>Stockage local strict :</b> les historiques, notes de mémoire, réglages et clés d'API résident exclusivement dans ton dossier <code>%APPDATA%\Jimmy</code>.</li>
-        <li><b>Zéro télémétrie :</b> aucune statistique d'usage n'est renvoyée à l'auteur de Jimy.</li>
+        <li><b>Aucun compte utilisateur :</b> pas d'email ni de téléphone demandé au lancement.</li>
+        <li><b>Stockage local strict :</b> historiques, mémoire, réglages et clés d'API résident dans ton dossier <code>%APPDATA%\Jimmy</code>.</li>
+        <li><b>Zéro télémétrie :</b> aucune statistique d'usage n'est collectée par l'auteur de Jimy.</li>
       </ul>
     </div>
 
     <!-- Pilier 3 -->
     <div class="pillar-box">
-      <h3>3. Extensibilité : L'écosystème universel Model Context Protocol (MCP)</h3>
+      <h3>3. Extensibilité : L'écosystème ouvert Model Context Protocol (MCP)</h3>
       <p>
-        L'autonomie d'un agent se mesure aux outils auxquels il peut se connecter. Microsoft Copilot bride volontairement les extensions pour favoriser son propre écosystème commercial Microsoft 365.
-      </p>
-      <p>
-        Jimy adopte nativement le standard ouvert <b>Model Context Protocol (MCP)</b> initié par l'industrie (découvre notre <a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">guide pour créer tes serveurs MCP sur Windows</a>). Tu peux brancher en quelques clics n'importe quel serveur MCP local ou distant : lecture de bases de données SQLite, navigation Chrome autonome, synchronisation avec ton coffre <b>Obsidian</b> (architecture PARA) ou automatisation de scripts PowerShell personnalisés. Dès qu'une démarche réussit, Jimy peut l'enregistrer sous forme de <i>Skill</i> réutilisable.
+        L'autonomie d'un agent se mesure aux outils auxquels il peut se connecter. Copilot privilégie les connecteurs Microsoft 365, là où Jimy adopte nativement le standard ouvert <b>Model Context Protocol (MCP)</b> (découvre notre <a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">guide pour créer tes serveurs MCP sur Windows</a>). Tu peux brancher des serveurs locaux pour lire des fichiers, interroger SQLite, automatiser son navigateur Chrome ou te connecter à un coffre <b>Obsidian</b>.
       </p>
     </div>
 
-    <!-- Pilier 4 -->
+    <!-- Q3 -->
+    <h2>Combien coûtent réellement Jimy, Copilot et Claude Computer Use ?</h2>
+    <p class="reponse">
+      Copilot Pro coûte 22 € TTC par mois et par poste, et Claude Computer Use facture de nombreux tokens visuels à chaque capture d'écran. L'application Jimy et ses cinq skins de base sont gratuits sous licence MIT : l'usage est gratuit avec un modèle local (Ollama, LM Studio) ou facturé au fournisseur API choisi.
+    </p>
     <div class="pillar-box">
-      <h3>4. Modèle économique : Open Source vs 22 €/mois vs Facturation au token</h3>
+      <h3>4. Modèle économique transparent et choix du cerveau IA</h3>
       <p>
-        L'accès aux capacités agentiques de Copilot exige un abonnement <b>Microsoft 365 Copilot Pro à 22 € TTC / mois</b> par poste. Claude Computer Use nécessite quant à lui des appels API continus transmettant des captures d'écran pleine résolution à chaque action, entraînant des factures API pouvant dépasser plusieurs dizaines de dollars par heure d'utilisation intensive.
-      </p>
-      <p>
-        <b>Jimy est un logiciel 100% gratuit sous licence open source MIT.</b> Tu utilises ta propre clé d'API chez le fournisseur de ton choix (OpenCode Go, OpenRouter, Claude, DeepSeek ou modèles locaux), bénéficiant d'une facturation au coût réel du token sans surcoût d'intermédiation. Cinq skins 3D complets sont offerts dès l'installation.
+        Avec Jimy, tu configures librement ton fournisseur de modèle : serveur local gratuit (LM Studio, Ollama) pour que tout reste sur le PC, ou clé API personnelle (OpenCode Go, OpenRouter, Claude, DeepSeek). Tu peux même affecter un modèle puissant au travail et un modèle rapide à la voix. Les skins premium optionnels viendront financer le projet.
       </p>
     </div>
 
-    <!-- Pilier 5 -->
     <div class="pillar-box">
       <h3>5. Ergonomie bureau : Compagnon 3D vivant vs Fenêtre figée</h3>
       <p>
-        Là où Copilot reste confiné dans une barre latérale rigide réduisant la surface de travail, et où Claude Computer Use s'exécute le plus souvent dans une machine virtuelle Docker déconnectée du quotidien, <b>Jimy s'incarne sous la forme d'un personnage 3D fluide</b> qui cohabite sur ton bureau Windows.
-      </p>
-      <p>
-        Il réagit en direct, esquive le curseur de ta souris, gère ses tâches de fond avec des compagnons visuels et communique par la voix avec des bulles élégantes, offrant une expérience utilisateur vivante sans jamais parasiter ton flux de production.
+        Là où Copilot reste confiné dans un volet latéral et où Claude Computer Use tourne souvent dans une machine virtuelle ou un conteneur, <b>Jimy s'incarne sous la forme d'un personnage 3D animé</b> directement sur ton bureau Windows. Il esquive la souris, lance des tâches longues avec un compagnon visuel et demande une carte d'autorisation avant toute action engageante.
       </p>
     </div>
 
-    <!-- Verdict -->
-    <h2>Verdict : Quelle solution choisir ?</h2>
+    <!-- Q4 Verdict -->
+    <h2>Verdict : quelle solution choisir sur PC Windows ?</h2>
+    <p class="reponse">
+      Retiens Microsoft Copilot pour les suites Microsoft 365 d'entreprise, Claude Computer Use pour des tests d'automatisation visuelle en sandbox, et Jimy si tu veux un assistant vocal open source sur Windows avec contrôle local de tes fichiers, mémoire persistante et zéro télémétrie.
+    </p>
     <p>
-      • <b>Choisis Microsoft Copilot</b> si tu évolues dans une grande entreprise sous contrat cadre Microsoft 365 et que l'intégration avec Word, Excel et Teams prime sur la confidentialité et le coût.<br>
-      • <b>Choisis Claude Computer Use</b> si tu es ingénieur IA souhaitant benchmarker des scénarios de computer vision automatisés dans un container sandboxé.<br>
-      • <b>Choisis Jimy</b> si tu veux un <b>vrai agent IA personnel sur ton PC Windows</b> : rapide, respectueux de tes données privées, pilotable à la voix hors-ligne, extensible via MCP et totalement libre.
+      • <b>Choisis Microsoft Copilot</b> si tu évolues en entreprise sous licence Microsoft 365 et que l'intégration Word, Excel et Teams prime.<br>
+      • <b>Choisis Claude Computer Use</b> si tu automates des scénarios visuels en environnement technique isolé via l'API Anthropic.<br>
+      • <b>Choisis Jimy</b> si tu veux un <b>vrai agent IA personnel sur ton PC Windows</b> : open source MIT, voix Whisper locale, cartes de sécurité et serveurs MCP. Tu peux aussi comparer d'autres outils locaux dans notre <a href="/comparatif/alternatives-copilot-windows-11.html" style="color:var(--coral)">dossier sur les alternatives à Copilot sur Windows 11</a>.
+    </p>
+
+    <section id="faq" style="margin:36px 0">
+      <h2>Questions fréquentes</h2>
+      <h3>Quelle différence principale entre Jimy et Microsoft Copilot sur Windows ?</h3>
+      <p>Microsoft Copilot reste centré sur le cloud Azure et les applications Microsoft 365 avec un abonnement Pro payant. Jimy est une application Windows open source sous licence MIT avec détection vocale locale Whisper, serveurs MCP et validation avant toute action engageante.</p>
+      <h3>Jimy fonctionne-t-il avec Claude ou un modèle local gratuit ?</h3>
+      <p>Oui. Tu branches librement ton propre fournisseur compatible OpenAI, comme OpenCode Go, OpenRouter, Claude ou DeepSeek, ou un serveur local gratuit via Ollama ou LM Studio.</p>
+      <h3>Pourquoi utiliser Jimy plutôt que Claude Computer Use en direct ?</h3>
+      <p>Claude Computer Use nécessite souvent un environnement technique de type conteneur et enchaîne de nombreuses captures d'écran par API. Jimy vit directement sur ton bureau Windows, se pilote à la voix en local et expose des outils précis via MCP.</p>
+    </section>
+
+    <p style="margin-top:26px;font-size:15px;color:var(--ink-dim)">
+      <b>À lire aussi :</b> retrouve <a href="/guides/" style="color:var(--coral)">tous les guides Jimy</a>, comment avoir un <a href="/guides/assistant-ia-comme-jarvis-pc.html" style="color:var(--coral)">assistant IA comme Jarvis sur PC</a> et le <a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">guide des serveurs MCP sur Windows</a>.
     </p>
 
     <!-- Call To Action -->
     <div class="cta-box">
       <h3>Prêt à essayer Jimy sur ton bureau ?</h3>
-      <p>Installeur Windows gratuit, open source et prêt en 3 minutes. Rejoins l'alternative privée aux assistants cloud.</p>
+      <p>Installeur Windows gratuit et open source, prêt en 3 minutes (modèle local ou clé API au choix ; signature SignPath en cours).</p>
       <a class="btn btn-main" href="https://github.com/Jimmyjoe13/jimmy-agent/releases/latest/download/Jimy-setup.exe" data-track="download">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
         Télécharger Jimy pour Windows (Gratuit)

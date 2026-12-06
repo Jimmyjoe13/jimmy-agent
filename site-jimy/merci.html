@@ -4,11 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jimy — Merci ! Activation de ton skin</title>
+<meta name="description" content="Confirmation d'achat et récupération de ta clé de licence pour activer ton skin premium dans l'agent IA Windows Jimy.">
 <meta name="theme-color" content="#0a0e1c">
 <link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
 <link rel="canonical" href="https://jimy-agent.me/merci.html">
 <meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jimy-agent.me/merci.html">
+<meta property="og:title" content="Jimy — Merci ! Activation de ton skin">
+<meta property="og:description" content="Confirmation d'achat et récupération de ta clé de licence pour activer ton skin premium dans Jimy.">
+<meta property="og:image" content="https://jimy-agent.me/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <script>window.JIMY_GA4_ID = "G-FK2NSSHQWM"; /* même ID GA4 que l'accueil */</script>
 <script src="/assets/tracking.js?v=2" defer></script>
 <link rel="stylesheet" href="/assets/site.css">
@@ -29,7 +36,7 @@ h1{font-size:38px;margin-bottom:8px}
 </style>
 </head>
 <body>
-<div class="card">
+<main class="card">
 <div class="logo"><span class="brand"><span class="brand-mark" role="img" aria-label="Agent Jimy"></span><strong>Jimy</strong></span></div>
 <h1>🦊 Merci !</h1>
 <p class="sub">Paiement confirmé. Voici ta clé pour débloquer ton skin dans Jimy.</p>
@@ -39,7 +46,7 @@ h1{font-size:38px;margin-bottom:8px}
 <a class="btn" id="activate" style="display:none" href="#">Copier la clé</a>
 <a class="btn2" href="https://jimy-agent.me/">Retour au site</a>
 <p class="hint" id="hint">Dans Jimy : onglet Skin → « Skins premium », colle la clé puis clique sur Activer. Garde-la précieusement : elle resservira si tu réinstalles Jimy.</p>
-</div>
+</main>
 <script>
 const params = new URLSearchParams(location.search);
 const slug = params.get('skin') || 'neon';

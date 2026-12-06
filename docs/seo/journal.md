@@ -117,3 +117,8 @@ format défini dans `04-procedures.md` § Journal). Remplace `site-jimy/JOURNAL_
 - Résultat : GSC 100 impressions (+317 %), 2 clics, pos. 7,8 ; hors marque 0 clic /
   2 impressions. GA4 : 35 sessions organiques (+338 %), 0 téléchargement.
 - Suite : suivi hebdomadaire et P5 pour les premiers signaux hors marque.
+
+### 2026-12-06 — S01 Publication + Plan d'action SEO P0/P1
+- Fait : fusion et mise en ligne S01 (guides Jarvis FR/EN), durcissement `verifier.py` sur tout le site, redirections `308` hubs/comparatifs dans `vercel.json` + page `404.html`, maillage `<main>` sur accueils et notes de version + `BreadcrumbList` EN, conformité GEO/Charte §4 sur `serveurs-mcp-windows-local.html`, `alternatives-copilot-windows-11.html` et `agent-ia-windows-vs-copilot.html`, `x-default` uniformisé EN, `sitemap.xml` enrichi `xhtml:link`, brouillons `H01` et `H02` rédigés.
+- Résultat : `verifier.py site` = 0 erreur sur l'ensemble des pages ; `max_turns` Hermes diagnostiqué (30/30 sur `S01`).
+- Suite : `S02` (07/12), exécution manuelle `H01`/`H02` par Jimmy puis lot P2 (`llms.txt`, EN MCP, CWV).

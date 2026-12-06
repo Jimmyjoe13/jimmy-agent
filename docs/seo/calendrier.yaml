@@ -18,18 +18,23 @@ taches:
 - id: S01
   type: contenu
   date: '2026-11-30'
-  statut: a_faire
+  statut: publie
   titre: Assistant IA comme Jarvis sur PC
   depend_de:
   - S00
   urls:
   - https://jimy-agent.me/en/guides/jarvis-ai-assistant-for-pc.html
   - https://jimy-agent.me/guides/assistant-ia-comme-jarvis-pc.html
+  publie_le: '2026-12-06'
+  notes:
+  - '2026-12-06 : publié avec validation Jimmy (P0/P1)'
 - id: H01
   type: hors_site
   date: '2026-11-30'
-  statut: a_faire
+  statut: en_validation
   titre: Relance PR awesome-ai-agents 1781 et contrôle de la fiche SaaSHub
+  notes:
+  - '2026-12-06 : brouillon prêt dans docs/seo/rapports/H01-brouillon.md (CLA PR #1781 + SaaSHub + GitHub EN)'
 - id: S02
   type: contenu
   date: '2026-12-07'
@@ -43,8 +48,10 @@ taches:
 - id: H02
   type: hors_site
   date: '2026-12-07'
-  statut: a_faire
+  statut: en_validation
   titre: Fiche AlternativeTo (alternative à Copilot, Cortana, Clippy)
+  notes:
+  - '2026-12-06 : brouillon prêt dans docs/seo/rapports/H02-brouillon.md'
 - id: S03
   type: contenu
   date: '2026-12-14'
