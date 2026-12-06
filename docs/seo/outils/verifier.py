@@ -233,6 +233,8 @@ def verifier_page(f, mot_cle=None, afficher=True):
 
     # Mesure et conversion
     html = open(f, encoding="utf-8").read()
+    if not html.lstrip().lower().startswith("<!doctype html>"):
+        rapport("ERREUR", "doctype <!DOCTYPE html> manquant au début du fichier")
     if GA4_ID not in html: rapport("ERREUR", f"ID GA4 {GA4_ID} absent")
     if TRACKING not in a.scripts_src: rapport("ERREUR", f"script {TRACKING} absent")
     if a.download == 0 and guide: rapport("ERREUR", "aucun bouton de téléchargement data-track=\"download\"")

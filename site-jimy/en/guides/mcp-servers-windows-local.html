@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP Servers on Windows: Setup &amp; Custom Guide (2026)</title>
+<meta name="description" content="Step-by-step guide to connect and build Model Context Protocol (MCP) servers on Windows (stdio, Python, Node.js) with approval prompts and local control.">
+<link rel="canonical" href="https://jimy-agent.me/en/guides/mcp-servers-windows-local.html">
+<link rel="alternate" hreflang="fr" href="https://jimy-agent.me/guides/serveurs-mcp-windows-local.html">
+<link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/guides/mcp-servers-windows-local.html">
+<link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/guides/mcp-servers-windows-local.html">
+<meta name="theme-color" content="#0a0e1c">
+<link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
+<link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>window.JIMY_GA4_ID = "G-FK2NSSHQWM";</script>
+<link rel="stylesheet" href="/assets/site.css">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jimy-agent.me/en/guides/mcp-servers-windows-local.html">
+<meta property="og:title" content="MCP Servers on Windows: Setup &amp; Custom Guide (2026)">
+<meta property="og:description" content="Step-by-step guide to connect and build Model Context Protocol (MCP) servers on Windows (stdio, Python, Node.js) with approval prompts and local control.">
+<meta property="og:image" content="https://jimy-agent.me/assets/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "How to Connect and Build MCP Servers on Windows for Your AI Agent",
+  "description": "Step-by-step guide to install, configure, and build Model Context Protocol (MCP) servers on Windows 10 and 11 using stdio transport, Python FastMCP, and Node.js.",
+  "inLanguage": "en",
+  "image": "https://jimy-agent.me/assets/og.png",
+  "datePublished": "2026-12-06T10:00:00+01:00",
+  "dateModified": "2026-12-06T10:00:00+01:00",
+  "author": { "@type": "Person", "name": "Jimmyjoe13", "url": "https://github.com/Jimmyjoe13" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Jimy Agent",
+    "url": "https://jimy-agent.me",
+    "logo": { "@type": "ImageObject", "url": "https://jimy-agent.me/assets/logo/icon-256.png" }
+  },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://jimy-agent.me/en/guides/mcp-servers-windows-local.html" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimy-agent.me/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://jimy-agent.me/en/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "MCP Servers on Windows", "item": "https://jimy-agent.me/en/guides/mcp-servers-windows-local.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the difference between a REST API and an MCP server?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A REST API uses custom endpoints and payloads that require glue code or manual docs for each tool. Model Context Protocol standardizes automatic discovery via tools/list, JSON-Schema argument validation, and interactive agent workflows."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do MCP servers work with any AI model provider?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Although Anthropic introduced the specification, MCP is model-agnostic. Whether you use Claude, DeepSeek, OpenRouter, or a local model running through Ollama or LM Studio, Jimy translates MCP tool calls for your chosen provider."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does running several local MCP servers slow down Windows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Over stdio transport, local MCP servers sit idle as lightweight child processes waiting for JSON-RPC messages and only consume noticeable CPU while an active tool runs."
+      }
+    }
+  ]
+}
+</script>
+
+<style>
+.doc .wrap { max-width: 880px; }
+.breadcrumb { font-size: 13px; color: var(--ink-mute); margin-bottom: 24px; font-family: var(--mono); }
+.breadcrumb a { color: var(--ink-dim); text-decoration: none; }
+.breadcrumb a:hover { color: var(--coral); }
+.badge-tech { display: inline-block; background: rgba(255, 106, 77, 0.12); color: var(--coral); border: 1px solid rgba(255, 106, 77, 0.3); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 99px; margin-bottom: 14px; }
+.meta-article { color: var(--ink-mute); font-size: 14px; margin-bottom: 32px; font-family: var(--mono); }
+.guide-toc { background: var(--night-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; margin: 30px 0 40px; }
+.guide-toc .toc-title { font-size: 16px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-dim); margin-bottom: 14px; font-weight: 700; }
+.guide-toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 14.5px; }
+.guide-toc a { color: var(--ink); text-decoration: none; display: flex; align-items: baseline; gap: 8px; }
+.guide-toc a:hover { color: var(--coral); }
+.guide-toc .num { color: var(--coral); font-family: var(--mono); font-size: 12.5px; font-weight: 700; }
+.section-block { margin: 44px 0; }
+.section-block h2 { font-size: 26px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section-block h3 { font-size: 19px; color: var(--ink); margin: 24px 0 12px; }
+.section-block p, .section-block li { font-size: 16px; line-height: 1.7; color: var(--ink-dim); }
+.section-block ul, .section-block ol { padding-left: 22px; margin: 16px 0; }
+.section-block li { margin-bottom: 8px; }
+.reponse { background: rgba(255, 106, 77, 0.07); border-left: 4px solid var(--coral); padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink) !important; margin: 14px 0 20px; line-height: 1.65; }
+.comp-table-wrap { overflow-x: auto; margin: 24px 0 34px; border-radius: var(--radius); border: 1px solid var(--line); }
+.comp-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; background: var(--night-2); }
+.comp-table th, .comp-table td { padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.comp-table th { background: rgba(255, 255, 255, 0.03); color: var(--ink); font-weight: 700; }
+.comp-table .highlight { background: rgba(255, 106, 77, 0.05); }
+.code-wrap { background: #05070f; border: 1px solid rgba(255, 255, 255, 0.08); border-radius: 12px; margin: 18px 0 24px; overflow: hidden; }
+.code-header { background: rgba(255, 255, 255, 0.04); padding: 8px 16px; display: flex; justify-content: space-between; align-items: center; font-family: var(--mono); font-size: 12px; color: var(--ink-mute); border-bottom: 1px solid rgba(255, 255, 255, 0.06); }
+.code-content { padding: 16px 20px; overflow-x: auto; font-family: var(--mono); font-size: 13.5px; line-height: 1.6; color: #d6deeb; margin: 0; }
+.code-content code { background: transparent; padding: 0; color: inherit; }
+.callout { background: rgba(255, 106, 77, 0.06); border-left: 3px solid var(--coral); padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 24px 0; }
+.callout p { margin: 0; font-size: 15px; color: var(--ink-dim); }
+.callout strong { color: var(--ink); }
+.callout-tip { background: rgba(155, 255, 122, 0.06); border-left: 3px solid #9bff7a; padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 24px 0; }
+.callout-tip p { margin: 0; font-size: 15px; color: var(--ink-dim); }
+.callout-tip strong { color: #9bff7a; }
+.cta-box { background: linear-gradient(135deg, rgba(255, 106, 77, 0.1) 0%, rgba(20, 24, 40, 0.95) 100%); border: 1px solid rgba(255, 106, 77, 0.35); border-radius: var(--radius); padding: 36px 32px; text-align: center; margin: 50px 0 30px; }
+.cta-box h2 { font-size: 24px; margin-bottom: 12px; color: var(--ink); border: 0; }
+.cta-box p { font-size: 16px; color: var(--ink-dim); max-width: 600px; margin: 0 auto 24px; }
+.liens-connexes { margin: 30px 0; }
+</style>
+</head>
+<body class="doc">
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="Jimy, home"><span class="brand-mark" role="img" aria-label="Jimy Agent"></span><strong>Jimy</strong></a>
+    <nav aria-label="Main navigation">
+      <a href="/en/#how-it-works">How It Works</a>
+      <a href="/en/#features">Features</a>
+      <a href="/en/guides/" class="active">Guides</a>
+      <a class="btn btn-main btn-sm" href="/en/#download">Download</a>
+      <a href="/guides/serveurs-mcp-windows-local.html" class="lang-switch" title="Lire en français" style="font-family:var(--mono);font-size:12px;color:var(--ink-mute);text-decoration:none;border:1px solid var(--line-2);padding:4px 8px;border-radius:6px;margin-left:6px">FR</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &gt; <a href="/en/guides/">Guides</a> &gt; <span>MCP Servers on Windows</span>
+    </nav>
+
+    <span class="badge-tech">Open Standard · Model Context Protocol</span>
+    <h1>How to Connect and Build MCP Servers on Windows for Your AI Agent</h1>
+    <p class="meta-article">Updated December 6, 2026 · By Jimmyjoe13 · 9 min read</p>
+
+    <p class="lead">
+      <strong>Model Context Protocol (MCP)</strong> is the open standard that connects an AI assistant to the folders, SQLite databases, and desktop tools on your PC. Learn how to configure ready-made MCP servers and write your own Python or Node.js tools on Windows 10 and 11 with <a href="/en/">Jimy</a> while keeping approval prompts in control.
+    </p>
+
+    <div class="guide-toc">
+      <p class="toc-title">Contents</p>
+      <ul>
+        <li><a href="#mcp-intro"><span class="num">01.</span> What is Model Context Protocol (MCP) and why use it on Windows?</a></li>
+        <li><a href="#stdio-transport"><span class="num">02.</span> How does MCP stdio transport work on Windows?</a></li>
+        <li><a href="#connect-official"><span class="num">03.</span> How do you connect an official MCP server like Filesystem or SQLite?</a></li>
+        <li><a href="#custom-server"><span class="num">04.</span> How can you build a custom Windows MCP server in Python or Node.js?</a></li>
+        <li><a href="#windows-security"><span class="num">05.</span> How do you secure MCP servers and approval permissions on Windows?</a></li>
+        <li><a href="#faq"><span class="num">06.</span> Frequently asked questions</a></li>
+      </ul>
+    </div>
+
+    <section class="section-block" id="mcp-intro">
+      <h2>01. What is Model Context Protocol (MCP) and why use it on Windows?</h2>
+      <p class="reponse">
+        Model Context Protocol (MCP) is an open JSON-RPC 2.0 standard that connects a desktop AI agent to local tools such as files, SQLite databases, and scripts without custom glue code per model. On Windows, servers run locally and expose only the folders and tools you explicitly approve.
+      </p>
+      <p>
+        Originally introduced by Anthropic and widely adopted across the open-source AI ecosystem, <strong>MCP</strong> works for AI agents in much the same way that <i>LSP (Language Server Protocol)</i> works for code editors:
+      </p>
+      <ul>
+        <li><strong>Model-agnostic tooling:</strong> A desktop agent like Jimy inspects available tools automatically and exposes them to Claude, OpenRouter, DeepSeek, or a local model via Ollama or LM Studio.</li>
+        <li><strong>Structured JSON-RPC 2.0 contracts:</strong> Every MCP server cleanly separates <i>Tools</i> (actions with validated inputs), <i>Resources</i> (read-only data), and <i>Prompts</i> (reusable workflows).</li>
+        <li><strong>Local execution with choice of brain:</strong> Tool servers run directly on your Windows machine. Voice recognition (<code class="mono">whisper.cpp</code>) stays local, while language-model inference can run locally or through the provider you choose.</li>
+      </ul>
+    </section>
+
+    <section class="section-block" id="stdio-transport">
+      <h2>02. How does MCP stdio transport work on Windows?</h2>
+      <p class="reponse">
+        With stdio transport, your Windows AI agent starts an MCP server as a quiet child process and exchanges JSON messages over standard input and output without opening any network port or web server. It launches on demand, uses minimal resources, and stays isolated on your machine.
+      </p>
+      <ol>
+        <li><strong>stdio (Standard Input / Output):</strong> Best choice on a personal Windows 10 or 11 desktop. There are no localhost TCP ports to manage or authenticate, and child processes close cleanly when the assistant stops.</li>
+        <li><strong>Streamable HTTP / SSE:</strong> Useful when tools live on another computer in your home network, a NAS, or a Docker container.</li>
+      </ol>
+
+      <div class="comp-table-wrap">
+        <table class="comp-table">
+          <thead>
+            <tr>
+              <th>Integration criterion</th>
+              <th class="highlight">Local MCP (stdio) with Jimy</th>
+              <th>Remote MCP (HTTP / SSE)</th>
+              <th>Custom REST API</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Open listening TCP port</td>
+              <td class="highlight">No (stdin / stdout only)</td>
+              <td>Yes (HTTP port)</td>
+              <td>Yes (HTTP server)</td>
+            </tr>
+            <tr>
+              <td>Automatic tool discovery</td>
+              <td class="highlight">Yes (<code class="mono">tools/list</code>)</td>
+              <td>Yes (<code class="mono">tools/list</code>)</td>
+              <td>No (manual wrapper code)</td>
+            </tr>
+            <tr>
+              <td>Approval cards in desktop UI</td>
+              <td class="highlight">Yes (built into Jimy)</td>
+              <td>Depends on client</td>
+              <td>Depends on client</td>
+            </tr>
+            <tr>
+              <td>Best suited for</td>
+              <td class="highlight">Personal Windows PC workflows</td>
+              <td>LAN servers &amp; containers</td>
+              <td>SaaS webhooks &amp; cloud apps</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        Reading the table honestly: local <code class="mono">stdio</code> is simpler and safer when tools inspect your own Windows files or Obsidian vault, whereas HTTP/SSE or standard REST APIs remain a better fit if your tools run on a separate always-on server.
+      </p>
+
+      <div class="callout">
+        <p><strong>Windows encoding tip:</strong> Always set <code class="mono">PYTHONUTF8=1</code> in Windows MCP server environments and write debug messages exclusively to <code class="mono">stderr</code> rather than <code class="mono">stdout</code>, because writing logs to stdout corrupts the JSON-RPC stream.</p>
+      </div>
+    </section>
+
+    <section class="section-block" id="connect-official">
+      <h2>03. How do you connect an official MCP server like Filesystem or SQLite?</h2>
+      <p class="reponse">
+        Declare each server in your JSON configuration file using npx for Node.js packages or uvx for Python tools, along with exact Windows folder paths wrapped in escaped backslashes. Restrict access to dedicated directories like Downloads or a project workspace rather than sharing the entire C: drive.
+      </p>
+      <p>
+        The open-source MCP community already maintains ready-to-run servers for common Windows workflows, including <strong>Filesystem</strong> (directory-scoped file inspection and editing) and <strong>SQLite</strong> (local database queries):
+      </p>
+
+      <h3>Sample Windows configuration (<code class="mono">mcp_config.json</code>)</h3>
+      <div class="code-wrap">
+        <div class="code-header">
+          <span>mcp_config.json</span>
+          <span>JSON</span>
+        </div>
+        <pre class="code-content"><code>{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-filesystem",
+        "C:\\Users\\YourName\\Documents\\AI-Projects",
+        "C:\\Users\\YourName\\Downloads"
+      ]
+    },
+    "sqlite": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-sqlite",
+        "--db-path",
+        "C:\\Users\\YourName\\Databases\\expenses_2026.db"
+      ]
+    }
+  }
+}</code></pre>
+      </div>
+
+      <div class="callout-tip">
+        <p><strong>Performance tip on Windows:</strong> Prefer <code class="mono">uvx</code> (included with Astral's <code class="mono">uv</code> tool) for Python MCP servers instead of maintaining heavy manual virtual environments. <code class="mono">uvx</code> isolates dependencies automatically and launches quickly.</p>
+      </div>
+    </section>
+
+    <section class="section-block" id="custom-server">
+      <h2>04. How can you build a custom Windows MCP server in Python or Node.js?</h2>
+      <p class="reponse">
+        You can create a custom MCP server in under thirty lines using the official Python FastMCP package or the TypeScript @modelcontextprotocol/sdk library. Define typed functions or JSON schemas for each tool, write logs to stderr instead of stdout, and test locally with the official MCP Inspector CLI.
+      </p>
+
+      <h3>Option A: Custom Windows health tool in Python (<code class="mono">FastMCP</code>)</h3>
+      <p>
+        With Python's <code class="mono">mcp</code> SDK and <code class="mono">psutil</code>, docstrings and type annotations become the tool contract automatically:
+      </p>
+      <div class="code-wrap">
+        <div class="code-header">
+          <span>windows_system_server.py</span>
+          <span>Python 3.11+</span>
+        </div>
+        <pre class="code-content"><code># Install: pip install "mcp[cli]" psutil
+import psutil
+from mcp.server.fastmcp import FastMCP
+
+mcp = FastMCP("WindowsSystem")
+
+@mcp.tool()
+def get_system_health() -> str:
+    """Return current Windows CPU usage, available RAM, and battery level."""
+    cpu_percent = psutil.cpu_percent(interval=1)
+    ram = psutil.virtual_memory()
+    battery = psutil.sensors_battery()
+    battery_info = (
+        f"{battery.percent}% ({'Plugged in' if battery.power_plugged else 'On battery'})"
+        if battery else "Desktop / No battery"
+    )
+    return (
+        f"Windows Diagnostics:\n"
+        f"- CPU usage: {cpu_percent}%\n"
+        f"- Available RAM: {ram.available // (1024 * 1024)} MB / {ram.total // (1024 * 1024)} MB\n"
+        f"- Battery: {battery_info}"
+    )
+
+if __name__ == "__main__":
+    mcp.run(transport="stdio")</code></pre>
+      </div>
+
+      <p>Test your script interactively from PowerShell before plugging it into Jimy:</p>
+      <div class="code-wrap">
+        <div class="code-header">
+          <span>PowerShell</span>
+          <span>CLI</span>
+        </div>
+        <pre class="code-content"><code>npx @modelcontextprotocol/inspector python windows_system_server.py</code></pre>
+      </div>
+
+      <h3>Option B: Lightweight Node.js / TypeScript server</h3>
+      <p>
+        If your automation helpers are written in JavaScript, use <code class="mono">@modelcontextprotocol/sdk</code> directly over <code class="mono">StdioServerTransport</code>:
+      </p>
+      <div class="code-wrap">
+        <div class="code-header">
+          <span>server.js</span>
+          <span>Node.js (ESM)</span>
+        </div>
+        <pre class="code-content"><code>import { Server } from "@modelcontextprotocol/sdk/server/index.js";
+import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import { CallToolRequestSchema, ListToolsRequestSchema } from "@modelcontextprotocol/sdk/types.js";
+
+const server = new Server(
+  { name: "project-tools", version: "1.0.0" },
+  { capabilities: { tools: {} } }
+);
+
+server.setRequestHandler(ListToolsRequestSchema, async () => ({
+  tools: [
+    {
+      name: "calculate_tax",
+      description: "Calculate sales tax and total amount from a net price",
+      inputSchema: {
+        type: "object",
+        properties: {
+          netAmount: { type: "number", description: "Net price in USD or EUR" },
+          rate: { type: "number", description: "Tax percentage (example: 20)", default: 20 }
+        },
+        required: ["netAmount"]
+      }
+    }
+  ]
+}));
+
+server.setRequestHandler(CallToolRequestSchema, async (request) => {
+  if (request.params.name === "calculate_tax") {
+    const net = request.params.arguments.netAmount;
+    const rate = request.params.arguments.rate ?? 20;
+    const tax = net * (rate / 100);
+    return {
+      content: [
+        { type: "text", text: `Net: ${net.toFixed(2)}, Tax (${rate}%): ${tax.toFixed(2)}, Total: ${(net + tax).toFixed(2)}` }
+      ]
+    };
+  }
+  throw new Error("Unknown tool");
+});
+
+await server.connect(new StdioServerTransport());</code></pre>
+      </div>
+    </section>
+
+    <section class="section-block" id="windows-security">
+      <h2>05. How do you secure MCP servers and approval permissions on Windows?</h2>
+      <p class="reponse">
+        Keep local MCP tools safe by whitelisting only narrow Windows subdirectories, injecting API credentials through environment variables rather than source code, and keeping human confirmation prompts enabled before any file deletion, shell command, or outbound request. Never grant root access to C:\ or sensitive system folders.
+      </p>
+      <p>
+        Giving a language model hands on your main operating system requires clear boundaries. In <a href="/en/">Jimy</a>, guardrails stay enforced in the core application regardless of your model choice:
+      </p>
+      <ul>
+        <li><strong>Folder allow-listing:</strong> Point filesystem servers only at specific project folders or your Obsidian vault, never <code class="mono">C:\</code> or <code class="mono">C:\Windows</code>.</li>
+        <li><strong>Approval cards before sensitive execution:</strong> Deleting files, modifying <code class="mono">.env</code> secrets, publishing online, or executing high-impact actions triggers a visible confirmation card where you approve or decline.</li>
+        <li><strong>Environment-injected credentials:</strong> Pass external service tokens inside the MCP server's <code class="mono">env</code> block rather than hardcoding keys in scripts or prompts.</li>
+      </ul>
+      <p>
+        If you plan to run Jimy alongside local inference rather than cloud APIs, check our <a href="/en/privacy.html">privacy policy</a> to see exactly which parts run on-device and which require network access.
+      </p>
+    </section>
+
+    <section class="section-block" id="faq">
+      <h2>Frequently asked questions on MCP servers</h2>
+      <div class="faq-list">
+        <h3>What is the difference between a REST API and an MCP server?</h3>
+        <p>A REST API uses custom endpoints and payloads that require glue code or manual docs for each tool. Model Context Protocol standardizes automatic discovery via <code class="mono">tools/list</code>, JSON-Schema argument validation, and interactive agent workflows.</p>
+
+        <h3>Do MCP servers work with any AI model provider?</h3>
+        <p>Yes. Although Anthropic introduced the specification, MCP is model-agnostic. Whether you use Claude, DeepSeek, OpenRouter, or a local model running through Ollama or LM Studio, Jimy translates MCP tool calls for your chosen provider.</p>
+
+        <h3>Does running several local MCP servers slow down Windows?</h3>
+        <p>No. Over <code class="mono">stdio</code> transport, local MCP servers sit idle as lightweight child processes waiting for JSON-RPC messages and only consume noticeable CPU while an active tool runs.</p>
+      </div>
+    </section>
+
+    <section class="section-block liens-connexes">
+      <h2>Read next</h2>
+      <ul>
+        <li><a href="/en/guides/" style="color:var(--coral)">All Windows AI guides for Jimy</a></li>
+        <li><a href="/en/guides/jarvis-ai-assistant-for-pc.html" style="color:var(--coral)">How to set up a Jarvis-like AI assistant on Windows PC</a></li>
+        <li><a href="/en/#features" style="color:var(--coral)">Explore Jimy's voice control, browser automation, and skills</a></li>
+        <li><a href="/en/privacy.html" style="color:var(--coral)">Privacy policy: what stays on your PC vs what uses the network</a></li>
+      </ul>
+    </section>
+
+    <div class="cta-box">
+      <h2>Run local MCP tools directly with Jimy on Windows</h2>
+      <p>
+        Download Jimy for Windows 10 or 11: local Whisper speech recognition, built-in MCP server support, approval cards, and your choice of local (LM Studio, Ollama) or cloud AI model.
+      </p>
+      <a class="btn btn-main" href="https://github.com/Jimmyjoe13/jimmy-agent/releases/latest/download/Jimy-setup.exe" data-track="download">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+        Download Jimy for Windows (free)
+      </a>
+      <p style="margin-top:14px;font-size:13px;color:var(--ink-mute)">
+        Free, open source app (MIT) · <a href="/en/#defender" style="color:var(--coral)">Windows SmartScreen guide</a>
+      </p>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="brand"><span class="brand-mark" role="img" aria-label="Jimy Agent"></span><strong>Jimy</strong></span>
+    <span>Jimy, with a single M · jimy-agent.me</span>
+    <nav aria-label="Footer links">
+      <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>
+      <a href="/en/privacy.html">Privacy policy</a>
+      <a href="/en/code-signing.html">Code signing policy</a>
+      <a href="/en/guides/">Guides</a>
+      <a href="/en/guides/jarvis-ai-assistant-for-pc.html">Jarvis PC guide</a>
+      <a href="/en/guides/mcp-servers-windows-local.html">MCP Guide</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/assets/tracking.js?v=2" defer></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+# Jimy
+
+> Free, open-source 3D desktop AI agent for Windows 10 and Windows 11 (64-bit, MIT license). Speak out loud or type: Jimy acts on your files, commands, Chrome browser, and local MCP servers with explicit approval prompts before sensitive actions.
+
+- Official site (EN): https://jimy-agent.me/en/
+- Official site (FR): https://jimy-agent.me/
+- Current release: v0.2.4 (Windows installer `Jimy-setup.exe`, MIT license)
+- Direct Windows download: https://github.com/Jimmyjoe13/jimmy-agent/releases/latest/download/Jimy-setup.exe
+- Source code & releases: https://github.com/Jimmyjoe13/jimmy-agent
+
+## Core Capabilities & Architecture
+
+- **Desktop 3D companion**: Floats above Windows applications, dodges the mouse cursor, shows live activity status, and includes 5 free base skins (Fox, Arctic, Fennec, Bear, Robot) plus upcoming premium skins (Neon, JEVA, ARK).
+- **Local speech recognition (`whisper.cpp`)**: Wake word "Jimy" and microphone speech-to-text (~65 MB downloaded on first launch, ~180 MB optional) run strictly locally on the user's PC. Raw microphone audio never leaves the computer.
+- **Voice output (4 engines)**: Windows local voices (free and offline), local OpenAI-compatible TTS (e.g., Kokoro), Fish Audio (via OpenRouter), or ElevenLabs.
+- **Bring your own language model**: Supports OpenCode Go, OpenRouter, Claude, DeepSeek, or any OpenAI-compatible local server such as LM Studio (`http://127.0.0.1:1234/v1`) or Ollama (`http://127.0.0.1:11434/v1`).
+- **Windows automation & MCP**: File operations, shell commands, dedicated Chrome browser control (search, price comparisons, form filling with pre-submit approval), Model Context Protocol (`stdio` MCP servers), reusable learned skills, background task execution, and on-demand active-window vision ("Look at my screen").
+- **Persistent memory & evolving soul (`SOUL.md`)**: Local storage (`%APPDATA%\Jimmy`), optional Obsidian vault integration, and self-updating behavioral lessons from user corrections while locking core safety rules.
+- **Guardrails & privacy**: No user account, no ads, no telemetry inside the app. Confirmation cards gate sending messages, payments, deletions, publishing, or touching `.env`/secret files.
+
+## Important Honest Limitations
+
+- **OS support**: Windows 10 and Windows 11 (64-bit) only; macOS is planned with no release date yet.
+- **Pricing distinction**: The Jimy application and 5 base skins are free and open source (MIT). Language model usage is free when using a local model (LM Studio / Ollama) or a provider's free tier; paid cloud APIs are billed directly by the user's chosen provider.
+- **Offline nuance**: Microphone speech recognition runs locally, and local LLM + Windows TTS allow offline operation on capable hardware. Using cloud LLMs, cloud TTS, or web browsing naturally requires an internet connection.
+- **Unsigned installer (temporary)**: `Jimy-setup.exe` is compiled by GitHub Actions from public source code while a free open-source certificate is pending with SignPath Foundation. Windows SmartScreen may warn until signing is granted.
+
+## English Documentation & Guides
+
+- [Jimy Home (EN)](https://jimy-agent.me/en/): Overview, animated desktop demo, skin showcase, SmartScreen unblock guide, and FAQ.
+- [Windows AI Guides Hub (EN)](https://jimy-agent.me/en/guides/): Index of step-by-step English Windows AI guides.
+- [Jarvis AI Assistant for PC (EN)](https://jimy-agent.me/en/guides/jarvis-ai-assistant-for-pc.html): Free Jarvis-like voice assistant setup, capabilities, privacy, and limits.
+- [MCP Servers on Windows (EN)](https://jimy-agent.me/en/guides/mcp-servers-windows-local.html): How to connect official `stdio` MCP servers (Filesystem, SQLite) and build custom Python FastMCP / Node.js servers on Windows.
+- [What's New in Jimy 0.2.4 (EN)](https://jimy-agent.me/en/news/jimy-0-2-4.html): Self-learning `SOUL.md`, 4 voice engines, and full English translation.
+- [What's New in Jimy 0.2.2 (EN)](https://jimy-agent.me/en/news/jimy-0-2-2.html): Visor UI, conversation management, and reliability updates.
+- [Privacy Policy (EN)](https://jimy-agent.me/en/privacy.html): Local data storage and network traffic breakdown.
+- [Code Signing Policy (EN)](https://jimy-agent.me/en/code-signing.html): SignPath Foundation process and GitHub Actions build verification.
+
+## Documentation & Guides en Français
+
+- [Accueil Jimy (FR)](https://jimy-agent.me/): Présentation, démo bureau, collection de skins, déblocage PowerShell SmartScreen et FAQ.
+- [Hub des Guides (FR)](https://jimy-agent.me/guides/): Tous les guides pas à pas pour installer et utiliser un assistant IA sur Windows.
+- [Assistant IA comme Jarvis sur PC (FR)](https://jimy-agent.me/guides/assistant-ia-comme-jarvis-pc.html): Guide complet pour parler à son PC Windows avec Jimy.
+- [Serveurs MCP sur Windows (FR)](https://jimy-agent.me/guides/serveurs-mcp-windows-local.html): Connecter et coder des serveurs MCP locaux en Python et Node.js sous Windows.
+- [Alternatives à Copilot sur Windows 11 (FR)](https://jimy-agent.me/comparatif/alternatives-copilot-windows-11.html): Comparatif 2026 des solutions open source et locales face à Microsoft Copilot.
+- [Jimy vs Copilot vs Claude (FR)](https://jimy-agent.me/comparatif/agent-ia-windows-vs-copilot.html): Analyse vie privée, voix locale Whisper, MCP et coûts.
+- [Nouveautés Jimy 0.2.4 (FR)](https://jimy-agent.me/nouveautes/jimy-0-2-4.html): Âme évolutive (`SOUL.md`), 4 voix et résumés de journée fiables.
+- [Politique de confidentialité (FR)](https://jimy-agent.me/confidentialite.html): Flux locaux vs réseau et conformité SignPath.
+- [Signature de code Windows (FR)](https://jimy-agent.me/code-signing.html): Demande SignPath Foundation et reproductibilité GitHub Actions.

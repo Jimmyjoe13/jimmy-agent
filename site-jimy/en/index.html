@@ -9,6 +9,7 @@
 <link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
 <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://jimy-agent.me/en/">
 <link rel="alternate" hreflang="fr" href="https://jimy-agent.me/">
 <link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/">
@@ -50,6 +51,23 @@
     "url": "https://github.com/Jimmyjoe13",
     "sameAs": ["https://github.com/Jimmyjoe13"]
   },
+  "inLanguage": ["en", "fr"],
+  "isAccessibleForFree": true,
+  "softwareRequirements": "Windows 10 or Windows 11 (64-bit)",
+  "dateModified": "2026-12-06",
+  "releaseNotes": "https://jimy-agent.me/en/news/jimy-0-2-4.html",
+  "softwareHelp": {
+    "@type": "WebPage",
+    "url": "https://jimy-agent.me/en/guides/"
+  },
+  "featureList": [
+    "Interactive 3D desktop companion on Windows (5 free base skins included)",
+    "Local whisper.cpp voice recognition (microphone audio never leaves the PC)",
+    "Four text-to-speech engines including offline Windows voices and local Kokoro",
+    "File management, shell automation, and dedicated Chrome browser control",
+    "Model Context Protocol (stdio MCP) support and BYO local (Ollama, LM Studio) or cloud LLMs",
+    "Approval prompts before sensitive actions and evolving SOUL.md / Obsidian memory"
+  ],
   "sameAs": ["https://github.com/Jimmyjoe13/jimmy-agent"],
   "license": "https://opensource.org/licenses/MIT"
 }
@@ -134,7 +152,7 @@
       <p class="meta mono reveal" style="--d:4">Windows 10 / 11 · 64-bit · 100% open source · <a href="#defender">SmartScreen prompt? Fast PowerShell command</a></p>
       <div class="hero-defender-hint reveal" style="--d:4;margin-top:14px;background:rgba(255,106,77,.08);border:1px solid rgba(255,106,77,.25);border-radius:12px;padding:10px 14px;font-size:13px;color:var(--ink-dim);display:flex;align-items:center;gap:10px">
         <span style="color:var(--coral);font-weight:700">🛡️ Antivirus Notice :</span>
-        <span>Installer verification in progress with <a href="/code-signing.html" style="color:var(--coral)">SignPath Foundation</a>. If Windows alerts: <a href="#defender" style="color:var(--coral);font-weight:600">instant unblock via PowerShell below</a>.</span>
+        <span>Installer verification in progress with <a href="/en/code-signing.html" style="color:var(--coral)">SignPath Foundation</a>. If Windows alerts: <a href="#defender" style="color:var(--coral);font-weight:600">instant unblock via PowerShell below</a>.</span>
       </div>
     </div>
 
@@ -149,7 +167,7 @@
         <div class="desk-task" id="task" aria-hidden="true"></div>
         <div class="said off" id="said" aria-hidden="true"><span class="wave"><i></i><i></i><i></i><i></i></span><span id="said-text"></span></div>
         <div class="bubble off" id="bubble" aria-hidden="true"></div>
-        <img class="avatar" id="avatar" src="/assets/skins/renard.webp" alt="Jimy Avatar" width="770" height="960">
+        <img class="avatar" id="avatar" fetchpriority="high" decoding="async" src="/assets/skins/renard.webp" alt="Jimy Avatar" width="770" height="960">
         <div class="taskbar" aria-hidden="true"><span></span><span></span><span class="jimy"></span><span></span><time id="clock">21:42</time></div>
       </div>
       <div class="picker" role="group" aria-label="Change demo skin">
@@ -233,7 +251,7 @@
       <article class="tile half reveal">
         <span class="tag mono">mcp · skills</span>
         <h3>He learns new skills</h3>
-        <p>Plug in Model Context Protocol servers to give him custom tools (<a href="/guides/serveurs-mcp-windows-local.html" style="color:var(--coral)">MCP Windows developer guide (FR)</a>). When a workflow succeeds, he saves it as an evolving skill.</p>
+        <p>Plug in Model Context Protocol servers to give him custom tools (<a href="/en/guides/mcp-servers-windows-local.html" style="color:var(--coral)">MCP Windows setup guide</a>). When a workflow succeeds, he saves it as an evolving skill.</p>
       </article>
 
       <article class="tile half reveal">
@@ -296,7 +314,7 @@
     <!-- Defender Notice & PowerShell Quick Box -->
     <aside class="defender reveal" id="defender" aria-labelledby="t-defender-en">
       <h3 id="t-defender-en">Windows Defender blocking the installer? It's temporary: SignPath certification in progress.</h3>
-      <p>Jimy is a <b>free and open source</b> project (auditable code on <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>; free usage with local models or your own API key). Our official code signing certification is currently being processed by <a href="https://signpath.org">SignPath Foundation</a> (see our <a href="/code-signing.html">code signing policy</a>). Until our cryptographic key is assigned, Windows SmartScreen displays a blue cautionary screen because the executable is new.</p>
+      <p>Jimy is a <b>free and open source</b> project (auditable code on <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>; free usage with local models or your own API key). Our official code signing certification is currently being processed by <a href="https://signpath.org">SignPath Foundation</a> (see our <a href="/en/code-signing.html">code signing policy</a>). Until our cryptographic key is assigned, Windows SmartScreen displays a blue cautionary screen because the executable is new.</p>
       
       <!-- PowerShell Quick Box -->
       <div class="ps-quickbox" style="background:#05070f;border:1px solid rgba(255,106,77,.45);border-radius:14px;padding:16px 20px;margin:20px 0;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
@@ -342,7 +360,7 @@
         <details><summary>Is it really free?</summary><p>The desktop app and five default skins are free under the MIT open source license. You only pay your language model provider if you use a paid cloud API (OpenCode Go, OpenRouter, Claude), or run free local models via Ollama / LM Studio.</p></details>
         <details><summary>Does it listen to me continuously?</summary><p>The microphone listens locally for the wake word “Jimy”. All audio processing happens on your machine via Whisper: raw audio never leaves your computer.</p></details>
         <details><summary>What hardware is needed?</summary><p>Windows 10 or 11, 64-bit. Jimy is tested and runs smoothly on a standard laptop with 16 GB of RAM, without requiring a dedicated graphics card.</p></details>
-        <details><summary>Why does Windows show a security warning?</summary><p>The installer is awaiting certification from SignPath Foundation (<a href="/code-signing.html">Code signing policy</a>). In the meantime, executables built via GitHub Actions trigger SmartScreen simply due to novelty. Follow our unblock guide: <a href="#defender">see here</a>.</p></details>
+        <details><summary>Why does Windows show a security warning?</summary><p>The installer is awaiting certification from SignPath Foundation (<a href="/en/code-signing.html">Code signing policy</a>). In the meantime, executables built via GitHub Actions trigger SmartScreen simply due to novelty. Follow our unblock guide: <a href="#defender">see here</a>.</p></details>
         <details><summary>What about macOS?</summary><p>macOS support is planned on our roadmap. For now, Jimy is optimized exclusively for Windows.</p></details>
         <details><summary>How do I activate a premium skin?</summary><p>Once the store opens, you will receive a license key after purchase. In the app, navigate to the Skin tab → “Premium Skins”, paste your key and click Activate. The skin downloads automatically.</p></details>
       </div>
@@ -381,11 +399,11 @@
     <span>Jimy, with a single M · jimy-agent.me</span>
     <nav aria-label="Footer Links">
       <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>
-      <a href="/confidentialite.html">Privacy</a>
-      <a href="/code-signing.html">Code Signing Policy</a>
+      <a href="/en/privacy.html">Privacy</a>
+      <a href="/en/code-signing.html">Code Signing Policy</a>
       <a href="/en/guides/">Guides</a>
-      <a href="/comparatif/agent-ia-windows-vs-copilot.html">Copilot Comparison</a>
-      <a href="/guides/serveurs-mcp-windows-local.html">MCP Guide</a>
+      <a href="/en/guides/jarvis-ai-assistant-for-pc.html">Jarvis PC Guide</a>
+      <a href="/en/guides/mcp-servers-windows-local.html">MCP Guide</a>
       <a href="/en/news/jimy-0-2-4.html">What's new in 0.2.4</a>
     </nav>
   </div>

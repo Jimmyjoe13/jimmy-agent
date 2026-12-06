@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Windows Code Signing Policy &amp; Security | Jimy Agent</title>
+<meta name="description" content="Jimy Windows code signing policy: SignPath Foundation certification status, GitHub Actions reproducible builds, and SmartScreen safety guidance.">
+<link rel="canonical" href="https://jimy-agent.me/en/code-signing.html">
+<link rel="alternate" hreflang="fr" href="https://jimy-agent.me/code-signing.html">
+<link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/code-signing.html">
+<link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/code-signing.html">
+<meta name="theme-color" content="#0a0e1c">
+<link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
+<link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script>window.JIMY_GA4_ID = "G-FK2NSSHQWM";</script>
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jimy-agent.me/en/code-signing.html">
+<meta property="og:title" content="Windows Code Signing Policy &amp; Security | Jimy Agent">
+<meta property="og:description" content="Jimy Windows code signing policy: SignPath Foundation certification status, GitHub Actions reproducible builds, and SmartScreen safety guidance.">
+<meta property="og:image" content="https://jimy-agent.me/assets/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimy-agent.me/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Code Signing Policy", "item": "https://jimy-agent.me/en/code-signing.html" }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="top"><div class="wrap"><a class="brand" href="/en/" aria-label="Jimy, home"><span class="brand-mark" role="img" aria-label="Jimy Agent"></span><strong>Jimy</strong></a><nav aria-label="Main navigation"><a href="/en/#skins">Skins</a><a href="/en/guides/">Guides</a><a href="/en/#faq">FAQ</a><a class="btn btn-main btn-sm" href="/en/#download">Download</a><a href="/code-signing.html" class="lang-switch" title="Lire en français" style="font-family:var(--mono);font-size:12px;color:var(--ink-mute);text-decoration:none;border:1px solid var(--line-2);padding:4px 8px;border-radius:6px;margin-left:6px">FR</a></nav></div></header>
+<main class="doc"><div class="wrap">
+<h1>Windows Code Signing Policy</h1>
+<div class="box">
+<p><b>Status:</b> free code signing for the Windows installer has been <b>requested</b> from SignPath Foundation. Until it is granted, the installer is unsigned and Windows SmartScreen may display a warning.</p>
+<p>Once granted: <b>Free code signing provided by <a href="https://about.signpath.io" rel="noopener">SignPath.io</a>, certificate by <a href="https://signpath.org" rel="noopener">SignPath Foundation</a>.</b></p>
+</div>
+
+<h2>What gets signed</h2>
+<ul>
+<li>Only the Jimy Windows installer (<code>Jimy-setup.exe</code>) and the application binaries it installs, built <b>by GitHub Actions</b> directly from the public source code in <a href="https://github.com/Jimmyjoe13/jimmy-agent" rel="noopener">github.com/Jimmyjoe13/jimmy-agent</a> (workflow <a href="https://github.com/Jimmyjoe13/jimmy-agent/blob/main/.github/workflows/installeur-windows.yml" rel="noopener">installeur-windows.yml</a>).</li>
+<li>No binary compiled on a personal computer is signed or distributed as an official release.</li>
+<li>Every code-signing request requires manual review and approval before release.</li>
+<li>Every official Windows build publishes a matching SHA-256 checksum on GitHub Releases so users can verify file integrity before running the installer.</li>
+</ul>
+
+<h2>Team roles and access controls</h2>
+<ul>
+<li><b>Committers and reviewers:</b> <a href="https://github.com/Jimmyjoe13" rel="noopener">Jimmyjoe13</a></li>
+<li><b>Approvers:</b> <a href="https://github.com/Jimmyjoe13" rel="noopener">Jimmyjoe13</a></li>
+</ul>
+<p>All team members enforce multi-factor authentication (MFA) on both GitHub and SignPath accounts.</p>
+
+<h2>Privacy &amp; network behavior</h2>
+<p>This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. Full details are published in our <a href="/en/privacy.html">privacy policy</a>.</p>
+
+<h2>SmartScreen &amp; safe installation</h2>
+<p>While our free open-source certificate request is in review, never disable Windows Defender or your antivirus software. You can inspect the source code, compare the SHA-256 hash on GitHub Releases, or follow our <a href="/en/#defender">PowerShell unblock walkthrough</a>.</p>
+</div></main>
+<footer class="foot"><div class="wrap"><span class="brand"><span class="brand-mark" role="img" aria-label="Jimy Agent"></span><strong>Jimy</strong></span><span>Jimy, with a single M · jimy-agent.me</span><nav aria-label="Footer links"><a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a><a href="/en/privacy.html">Privacy policy</a><a href="/en/code-signing.html">Code signing policy</a><a href="/en/guides/">Guides</a></nav></div></footer>
+<script src="/assets/tracking.js?v=2" defer></script>
+</body>
+</html>

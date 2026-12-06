@@ -9,6 +9,7 @@
 <link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
 <link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="canonical" href="https://jimy-agent.me/">
 <link rel="alternate" hreflang="fr" href="https://jimy-agent.me/">
 <link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/">
@@ -48,6 +49,23 @@
     "url": "https://github.com/Jimmyjoe13",
     "sameAs": ["https://github.com/Jimmyjoe13"]
   },
+  "inLanguage": ["fr", "en"],
+  "isAccessibleForFree": true,
+  "softwareRequirements": "Windows 10 ou Windows 11 (64 bits)",
+  "dateModified": "2026-12-06",
+  "releaseNotes": "https://jimy-agent.me/nouveautes/jimy-0-2-4.html",
+  "softwareHelp": {
+    "@type": "WebPage",
+    "url": "https://jimy-agent.me/guides/"
+  },
+  "featureList": [
+    "Personnage 3D interactif sur le bureau Windows (5 skins de base offerts)",
+    "Reconnaissance vocale whisper.cpp locale (audio conservé sur le PC)",
+    "Synthèse vocale multi-moteurs (voix Windows locales, Kokoro, Fish Audio, ElevenLabs)",
+    "Automatisation de fichiers, commandes système et navigateur Chrome dédié",
+    "Compatibilité serveurs MCP (stdio) et modèles locaux LM Studio / Ollama ou API cloud",
+    "Cartes d'autorisation avant toute action sensible et mémoire évolutive (SOUL.md, Obsidian)"
+  ],
   "sameAs": ["https://github.com/Jimmyjoe13/jimmy-agent"],
   "license": "https://opensource.org/licenses/MIT"
 }
@@ -162,7 +180,7 @@
         <div class="desk-task" id="task" aria-hidden="true"></div>
         <div class="said off" id="said" aria-hidden="true"><span class="wave"><i></i><i></i><i></i><i></i></span><span id="said-text"></span></div>
         <div class="bubble off" id="bubble" aria-hidden="true"></div>
-        <img class="avatar" id="avatar" src="/assets/skins/renard.webp" alt="Avatar 3D Jimy animé sur le bureau Windows" width="770" height="960">
+        <img class="avatar" id="avatar" fetchpriority="high" decoding="async" src="/assets/skins/renard.webp" alt="Avatar 3D Jimy animé sur le bureau Windows" width="770" height="960">
         <div class="taskbar" aria-hidden="true"><span></span><span></span><span class="jimy"></span><span></span><time id="clock">21:42</time></div>
       </div>
       <div class="picker" role="group" aria-label="Changer le skin de la démo">
