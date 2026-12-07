@@ -38,7 +38,7 @@ taches:
 - id: S02
   type: contenu
   date: '2026-12-07'
-  statut: a_faire
+  statut: en_validation
   titre: Assistant vocal Windows 11 et remplaçant de Cortana
   depend_de:
   - S00
