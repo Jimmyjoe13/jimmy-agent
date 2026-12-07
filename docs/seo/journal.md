@@ -126,3 +126,7 @@ format défini dans `04-procedures.md` § Journal). Remplace `site-jimy/JOURNAL_
 - Fait : création de `/en/guides/mcp-servers-windows-local.html`, `/en/privacy.html` et `/en/code-signing.html` avec `hreflang` réciproques et `x-default` EN ; suppression de tous les liens FR internes sur `/en/` ; création de `/llms.txt` et `/.well-known/security.txt` ; enrichissement JSON-LD `SoftwareApplication` sur `/` et `/en/` (`featureList`, `releaseNotes`, `softwareHelp`, `softwareRequirements`, `dateModified`) ; ajout preloads polices `bricolage` + `instrument-sans` sur tout le site et gabarits ; nettoyage marqueurs `--- S01` des hubs + garde doctype dans `verifier.py` ; `sitemap.xml` passé à `18` URLs.
 - Résultat : site FR/EN symétrique hors comparatifs Copilot (fusion `S04` le 21/12) ; `verifier.py site` = 0 erreur.
 - Suite : monitoring `S02` (07/12), actions manuelles `H01`/`H02` et demande d'indexation GSC des nouvelles URLs EN.
+### 2026-12-07 — S02 Assistant vocal Windows 11 et remplaçant de Cortana
+- Fait : publication validée par Jimmy (`SEO OK S02`) — fusion `seo/S02` en un commit (92dfa03), guides `/guides/assistant-vocal-windows-11.html` + `/en/guides/voice-assistant-windows-11.html`, maillage hubs + guides Jarvis FR/EN, `sitemap.xml` lastmod 2026-12-07, branche distante supprimée.
+- Résultat : `verifier.py site` = 0 erreur ; production Vercel OK ; accueil + 2 pages = 200 ; sitemap resoumis (0 erreur) ; URLs inconnues de Google (à indexer).
+- Suite : demande d'indexation GSC manuelle des 2 URLs par Jimmy ; contrôle J14 jeudi.
