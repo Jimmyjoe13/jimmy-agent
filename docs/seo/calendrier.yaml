@@ -38,13 +38,14 @@ taches:
 - id: S02
   type: contenu
   date: '2026-12-07'
-  statut: a_faire
+  statut: publie
   titre: Assistant vocal Windows 11 et remplaçant de Cortana
   depend_de:
   - S00
   urls:
   - https://jimy-agent.me/guides/assistant-vocal-windows-11.html
   - https://jimy-agent.me/en/guides/voice-assistant-windows-11.html
+  publie_le: '2026-12-07'
 - id: H02
   type: hors_site
   date: '2026-12-07'

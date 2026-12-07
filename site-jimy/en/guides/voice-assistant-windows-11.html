@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Assistant for Windows 11: Control Your PC by Voice</title>
+<meta name="description" content="Looking for a voice assistant for Windows 11? Compare Jimy, Voice Access and Copilot, control your PC by voice and see where your audio goes.">
+<link rel="canonical" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html">
+<link rel="alternate" hreflang="fr" href="https://jimy-agent.me/guides/assistant-vocal-windows-11.html">
+<link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html">
+<link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html">
+<meta name="theme-color" content="#0a0e1c">
+<link rel="icon" href="/assets/logo/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/logo/icon-256.png">
+<script>window.JIMY_GA4_ID = "G-FK2NSSHQWM";</script>
+<link rel="preload" href="/assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html">
+<meta property="og:title" content="Voice Assistant for Windows 11: Control Your PC by Voice">
+<meta property="og:description" content="Looking for a voice assistant for Windows 11? Compare Jimy, Voice Access and Copilot, control your PC by voice and see where your audio goes.">
+<meta property="og:image" content="https://jimy-agent.me/assets/og.png">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "The best voice assistant for Windows 11 now that Cortana is gone",
+  "description": "Looking for a voice assistant for Windows 11? Compare Jimy, Voice Access and Copilot, control your PC by voice and see where your audio goes.",
+  "inLanguage": "en",
+  "image": "https://jimy-agent.me/assets/og.png",
+  "datePublished": "2026-12-07T08:05:11+01:00",
+  "dateModified": "2026-12-07T08:05:11+01:00",
+  "author": { "@type": "Person", "name": "Jimmyjoe13", "url": "https://github.com/Jimmyjoe13" },
+  "publisher": { "@type": "Organization", "name": "Jimy Agent", "url": "https://jimy-agent.me",
+    "logo": { "@type": "ImageObject", "url": "https://jimy-agent.me/assets/logo/icon-256.png" } },
+  "mainEntityOfPage": { "@type": "WebPage", "@id": "https://jimy-agent.me/en/guides/voice-assistant-windows-11.html" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jimy-agent.me/en/" },
+    { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://jimy-agent.me/en/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "Voice assistant for Windows 11", "item": "https://jimy-agent.me/en/guides/voice-assistant-windows-11.html" }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "Set up Jimy as a voice assistant on Windows 11",
+  "description": "Install Jimy, prepare local speech recognition, choose a language model and adjust listening.",
+  "step": [
+    { "@type": "HowToStep", "position": 1, "name": "Run the installer", "text": "Download Jimy-setup.exe and open it. If SmartScreen displays a warning, use the walkthrough on the Jimy website." },
+    { "@type": "HowToStep", "position": 2, "name": "Prepare speech recognition", "text": "On first launch, let Jimy download the whisper.cpp model, approximately 65 MB, with another 180 MB optional download." },
+    { "@type": "HowToStep", "position": 3, "name": "Choose a language model", "text": "Configure an online provider or a local OpenAI-compatible server such as LM Studio or Ollama." },
+    { "@type": "HowToStep", "position": 4, "name": "Adjust listening", "text": "Under Settings → Listening, enable or adjust listening, then call Jimy by name and start with a simple request." }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I enable Voice Access in Windows 11?", "acceptedAnswer": { "@type": "Answer", "text": "Open Start, then go to Settings → Accessibility → Speech and turn on Voice Access. The initial setup needs an internet connection to download the required files. After that, on-device recognition works without a connection on Windows 11 version 22H2 or later." } },
+    { "@type": "Question", "name": "What is the best voice assistant for Windows 11?", "acceptedAnswer": { "@type": "Answer", "text": "Voice Access is the simplest built-in choice for Windows commands and dictation. Copilot fits users who want a Microsoft voice conversation online. Jimy is the option to try for natural requests and actions on files, commands and its own browser, with local speech recognition and approval cards for sensitive actions." } },
+    { "@type": "Question", "name": "Does Jimy work on Windows 10?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Jimy works on 64-bit Windows 10 and Windows 11. Voice Access, the built-in feature covered in this guide, requires Windows 11 version 22H2 or later. On either system, Jimy needs a local or online language model provider to understand and process your requests." } }
+  ]
+}
+</script>
+<style>
+.doc .wrap { max-width: 880px; }
+.breadcrumb { font-size: 13px; color: var(--ink-mute); margin-bottom: 24px; font-family: var(--mono); }
+.breadcrumb a { color: var(--ink-dim); text-decoration: none; }
+.breadcrumb a:hover { color: var(--coral); }
+.badge-tech { display: inline-block; background: rgba(255, 106, 77, 0.12); color: var(--coral); border: 1px solid rgba(255, 106, 77, 0.3); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; padding: 4px 10px; border-radius: 99px; margin-bottom: 14px; }
+.meta-article { color: var(--ink-mute); font-size: 14px; margin-bottom: 32px; font-family: var(--mono); }
+.guide-toc { background: var(--night-2); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; margin: 30px 0 40px; }
+.guide-toc .toc-title { font-size: 16px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-dim); margin-bottom: 14px; font-weight: 700; }
+.guide-toc ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; font-size: 14.5px; }
+.guide-toc a { color: var(--ink); text-decoration: none; }
+.guide-toc a:hover { color: var(--coral); }
+.section-block { margin: 44px 0; }
+.section-block h2 { font-size: 26px; color: var(--ink); margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line); }
+.section-block h3 { font-size: 19px; color: var(--ink); margin: 24px 0 12px; }
+.section-block p, .section-block li { font-size: 16px; line-height: 1.7; color: var(--ink-dim); }
+.section-block ul, .section-block ol { padding-left: 22px; margin: 16px 0; }
+.section-block li { margin-bottom: 8px; }
+.reponse { background: rgba(255, 106, 77, 0.07); border-left: 4px solid var(--coral); padding: 16px 20px; border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink) !important; }
+.comp-table-wrap { overflow-x: auto; margin: 24px 0 34px; border-radius: var(--radius); border: 1px solid var(--line); }
+.comp-table { width: 100%; border-collapse: collapse; text-align: left; font-size: 14.5px; background: var(--night-2); }
+.comp-table th, .comp-table td { padding: 14px 16px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.comp-table th { background: rgba(255, 255, 255, 0.03); color: var(--ink); font-weight: 700; }
+.comp-table .highlight { background: rgba(255, 106, 77, 0.05); }
+.callout { background: rgba(255, 106, 77, 0.06); border-left: 3px solid var(--coral); padding: 16px 20px; border-radius: 0 10px 10px 0; margin: 24px 0; }
+.callout p { margin: 0; font-size: 15px; color: var(--ink-dim); }
+.cta-box { background: linear-gradient(135deg, rgba(255, 106, 77, 0.1) 0%, rgba(20, 24, 40, 0.95) 100%); border: 1px solid rgba(255, 106, 77, 0.35); border-radius: var(--radius); padding: 36px 32px; text-align: center; margin: 50px 0 30px; }
+.cta-box h2 { font-size: 24px; margin-bottom: 12px; color: var(--ink); border: 0; }
+.cta-box p { font-size: 16px; color: var(--ink-dim); max-width: 600px; margin: 0 auto 24px; }
+.liens-connexes { margin: 30px 0; }
+</style>
+</head>
+<body class="doc">
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="/en/" aria-label="Jimy, home"><span class="brand-mark" role="img" aria-label="Agent Jimy"></span><strong>Jimy</strong></a>
+    <nav aria-label="Main navigation">
+      <a href="/en/#how-it-works">How It Works</a>
+      <a href="/en/#features">Features</a>
+      <a href="/en/guides/" class="active">Guides</a>
+      <a class="btn btn-main btn-sm" href="/en/#download">Download</a>
+      <a href="https://jimy-agent.me/guides/assistant-vocal-windows-11.html" class="lang-switch" title="Lire en français" style="font-family:var(--mono);font-size:12px;color:var(--ink-mute);text-decoration:none;border:1px solid var(--line-2);padding:4px 8px;border-radius:6px;margin-left:6px">FR</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <a href="/en/">Home</a> &gt; <a href="/en/guides/">Guides</a> &gt; <span>Voice assistant for Windows 11</span>
+    </nav>
+    <span class="badge-tech">Windows guide · Voice and privacy</span>
+    <h1>The best voice assistant for Windows 11 now that Cortana is gone</h1>
+    <p class="meta-article">Updated December 7, 2026 · By Jimmyjoe13 · 8 min read</p>
+    <p class="lead">A voice assistant for Windows 11 can follow commands, dictate text or act on your files, depending on the tool. With Cortana gone, Voice Access, Copilot and Jimy serve different needs. This guide compares them and explains how to keep speech recognition on your PC.</p>
+    <div class="guide-toc">
+      <p class="toc-title">Contents</p>
+      <ul>
+        <li><a href="#cortana-replacement">What replaced Cortana on Windows 11?</a></li>
+        <li><a href="#voice-assistant">Is there a voice assistant for Windows 11?</a></li>
+        <li><a href="#comparatif">Voice Access, Hey Copilot or Jimy: compared</a></li>
+        <li><a href="#control-pc">Can I control my PC with my voice?</a></li>
+        <li><a href="#voice-privacy">Does my voice leave my PC?</a></li>
+        <li><a href="#installation">How do I install an AI voice assistant on Windows 11?</a></li>
+        <li><a href="#faq">Frequently asked questions</a></li>
+      </ul>
+    </div>
+    <section class="section-block" id="cortana-replacement">
+      <h2>What replaced Cortana on Windows 11?</h2>
+      <p class="reponse">Microsoft retired the standalone Cortana app in spring 2023 and now points users to Voice Access and Copilot. Voice Access handles Windows commands and dictation, while Copilot offers online AI conversations. Jimy adds another option: local speech recognition, spoken replies and practical actions on your PC.</p>
+      <p>Microsoft confirms the retirement date on its <a href="https://support.microsoft.com/en-us/cortana/end-of-support-for-cortana" rel="noopener">official Cortana support page</a>. The alternatives it lists solve different problems. Voice Access controls the interface and writes text with your voice. Copilot focuses on conversations with an AI model. Neither one is a direct replacement for every task Cortana users may remember.</p>
+      <p>Jimy belongs to a third category: desktop AI agents. You can ask it in your own words to find a file, compare documents or use its built-in Chrome browser. Its 3D character reacts while it works, and an approval card appears before consequential actions such as sending, publishing, paying or deleting.</p>
+      <p>If you mainly need Windows accessibility, start with Voice Access, which is included in Windows 11 version 22H2 and later. If you want a conversation tied to Microsoft services, look at Copilot. If you want a Jarvis-like assistant that speaks and acts on your computer, Jimy is the option to try, with the limitations explained below.</p>
+    </section>
+    <section class="section-block" id="voice-assistant">
+      <h2>Is there a voice assistant for Windows 11?</h2>
+      <p class="reponse">Yes. Windows 11 includes Voice Access for commands and dictation, and the Copilot app provides voice conversations where available. Jimy is a free, open source desktop agent that adds natural-language requests and actions on files, commands and its own browser. Your best option depends on the work you want the assistant to do.</p>
+      <p>To turn on Voice Access, open <strong>Start → Settings → Accessibility → Speech</strong> and switch on Voice Access. Microsoft’s <a href="https://support.microsoft.com/en-us/accessibility/windows/voice-access/set-up-voice-access" rel="noopener">Voice Access setup guide</a> says the initial setup requires an internet connection. Once the required language files are installed, recognition runs on the device, including without an internet connection.</p>
+      <p>You can then open apps, switch between them or dictate a message. This mode uses commands recognized by Windows rather than interpreting a broad goal and organizing several tasks on its own. That makes it a direct and predictable way to control the interface.</p>
+      <p>Jimy works differently: you describe the result you want, such as “Find the PDFs in this folder and compare their amounts” or “Fill in this form, but wait for my approval before submitting it.” The language model interprets the request and uses the available tools. Keep approval cards enabled and test new workflows on unimportant files first.</p>
+    </section>
+    <section class="section-block" id="comparatif">
+      <h2>Voice Access, Hey Copilot or Jimy: compared</h2>
+      <div class="comp-table-wrap">
+        <table class="comp-table">
+          <thead><tr><th>Feature</th><th>Windows Voice Access</th><th>Hey Copilot</th><th class="highlight">Jimy</th></tr></thead>
+          <tbody>
+            <tr><td>Understands natural requests</td><td>No: recognized commands and dictation</td><td>Yes: conversations with Copilot</td><td class="highlight">Yes: requests handled by your chosen model</td></tr>
+            <tr><td>Acts on files and browser</td><td>Partial: interface control, apps and dictation</td><td>Partial: not all Copilot features are available by voice</td><td class="highlight">Yes: files, commands and built-in Chrome browser</td></tr>
+            <tr><td>Speaks answers aloud</td><td>No: control and visual feedback</td><td>Yes: voice conversations</td><td class="highlight">Yes: four speech engines, including Windows speech</td></tr>
+            <tr><td>Where your voice goes</td><td>On-device after initial setup</td><td>Local wake word, then audio sent to the voice service</td><td class="highlight">Microphone and recognition stay local; model and speech output depend on settings</td></tr>
+            <tr><td>Free</td><td>Yes: included with Windows 11</td><td>Partial: availability depends on subscription and region</td><td class="highlight">Free app; a local or free model is needed to avoid usage charges</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Voice Access is the most direct choice for controlling the Windows interface without installing an agent. Microsoft’s <a href="https://support.microsoft.com/en-us/accessibility/windows/voice-access/use-voice-access-to-control-your-pc-author-text-with-your-voice" rel="noopener">PC control documentation</a> confirms that its modern recognition runs on-device and works without internet. Jimy, by contrast, requires installation and a language model provider.</p>
+      <p>Hey Copilot makes more sense if you already use Microsoft’s ecosystem. Its <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/how-hey-copilot-wake-word-works-in-microsoft-365-copilot" rel="noopener">wake-word documentation</a> describes local “Hey Copilot” detection, followed by audio being sent to the voice service for a response. Microsoft also says <a href="https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-voice-features-in-microsoft-365-copilot" rel="noopener">voice availability depends on subscription and region</a>.</p>
+      <p>Jimy is better suited to natural requests and hands-on tasks, but it remains a young Windows-only project whose answers depend on your chosen model. If you want a broader look at the agent approach, read about <a href="/en/guides/jarvis-ai-assistant-for-pc.html">using a Jarvis-like AI assistant on your PC</a>.</p>
+    </section>
+    <section class="section-block" id="control-pc">
+      <h2>Can I control my PC with my voice?</h2>
+      <p class="reponse">Yes. Use Voice Access for specific Windows commands, or ask Jimy to complete a broader task with its tools. Jimy can work on files, run commands and use its own Chrome browser. Start with narrow, reversible requests and check the result before allowing anything that sends, publishes, pays or deletes.</p>
+      <p>Voice Access is useful when you know the action you want: open an app, click an interface element or dictate text into a field. It gives you direct control without asking an AI agent to plan several steps. Microsoft provides a command guide to help you learn the supported phrasing.</p>
+      <p>Jimy is more appropriate when you know the outcome rather than each click. You might ask it to locate a document, compare several quotes or fill a form with details you provide. Its memory can retain preferences and past corrections, while reusable skills provide procedures it can follow again.</p>
+      <p>These abilities do not remove the need for supervision. Use a test folder, keep the approval cards enabled and review the outcome. Jimy’s capabilities also depend on the model you connect: a smaller local model may struggle with complex instructions that a larger online model handles better.</p>
+    </section>
+    <section class="section-block" id="voice-privacy">
+      <h2>Does my voice leave my PC?</h2>
+      <p class="reponse">It depends on the tool and the processing step. Voice Access recognizes speech on-device after setup. Jimy keeps microphone audio and whisper.cpp recognition on your PC, but online models and speech engines transmit text. Hey Copilot detects its wake word locally, then sends audio to the Copilot voice service.</p>
+      <ul>
+        <li><strong>Voice Access:</strong> Microsoft says recognition happens on the device and works without internet after the initial setup. The first connection is still needed for setup and language files.</li>
+        <li><strong>Hey Copilot:</strong> a small local service listens only for the wake word using a ten-second memory buffer, which Microsoft says is not recorded or stored. Once activated, audio goes to the Copilot voice service, and an internet connection is required for an answer.</li>
+        <li><strong>Jimy:</strong> the wake word “Jimy” and whisper.cpp recognition are processed on your machine. Microphone audio is not sent to a model provider. You can adjust or disable listening under <strong>Settings → Listening</strong>.</li>
+      </ul>
+      <p>Privacy does not stop at the microphone. With an online model, the text of your request goes to that provider. With an online speech engine, the text to be spoken is processed by that service. With a local model and the local Windows speech engine, those processing steps stay on your PC; any web action you request naturally uses the network.</p>
+      <p>Jimy requires no account and includes no ads or telemetry. History, memory, settings and keys are stored locally. The <a href="/en/privacy.html">Jimy privacy policy</a> explains these flows so you can choose the configuration that matches your needs.</p>
+    </section>
+    <section class="section-block" id="installation">
+      <h2>How do I install an AI voice assistant on Windows 11?</h2>
+      <p class="reponse">Download Jimy-setup.exe, let speech recognition prepare on first launch, then configure a local or online language model provider. Enable listening under Settings → Listening and call Jimy by name. The app is free; model usage is free only when you choose a local model or a free provider option.</p>
+      <ol>
+        <li><strong>Run the installer.</strong> Download <code>Jimy-setup.exe</code> with the button below and open it. The installer is not signed yet, so SmartScreen may display a warning. Follow the <a href="/en/#defender">Jimy SmartScreen walkthrough</a> and never disable your antivirus to install the app.</li>
+        <li><strong>Prepare voice recognition.</strong> On first launch, Jimy downloads its whisper.cpp recognition model, approximately 65 MB, with another 180 MB optional download. Recognition then runs on your PC.</li>
+        <li><strong>Choose a language model.</strong> In the provider settings, configure OpenCode Go, OpenRouter, Claude, DeepSeek or an OpenAI-compatible provider. You can also connect a local server such as LM Studio or Ollama. Keys and settings are stored locally.</li>
+        <li><strong>Adjust listening and test.</strong> Under <strong>Settings → Listening</strong>, enable or adjust listening. Say “Jimy,” then try a harmless request before using files, commands or the browser.</li>
+      </ol>
+      <p>Jimy works on 64-bit Windows 10 and 11. It was developed on a Ryzen 7 laptop with 16 GB of memory and no dedicated graphics card, and it includes three graphics profiles. Requirements for a local model still depend on the model you choose: start small if your computer is modest.</p>
+      <div class="callout"><p>Provider setting labels remain generic here because they depend on the service you select. Settings → Listening is the Jimy path used to adjust or turn off listening.</p></div>
+    </section>
+    <section class="section-block" id="faq">
+      <h2>Frequently asked questions</h2>
+      <h3>How do I enable Voice Access in Windows 11?</h3>
+      <p>Open Start, then go to Settings → Accessibility → Speech and turn on Voice Access. The initial setup needs an internet connection to download the required files. After that, on-device recognition works without a connection on Windows 11 version 22H2 or later.</p>
+      <h3>What is the best voice assistant for Windows 11?</h3>
+      <p>Voice Access is the simplest built-in choice for Windows commands and dictation. Copilot fits users who want a Microsoft voice conversation online. Jimy is the option to try for natural requests and actions on files, commands and its own browser, with local speech recognition and approval cards for sensitive actions.</p>
+      <h3>Does Jimy work on Windows 10?</h3>
+      <p>Yes. Jimy works on 64-bit Windows 10 and Windows 11. Voice Access, the built-in feature covered in this guide, requires Windows 11 version 22H2 or later. On either system, Jimy needs a local or online language model provider to understand and process your requests.</p>
+    </section>
+    <section class="section-block liens-connexes">
+      <h2>Read next</h2>
+      <ul>
+        <li><a href="/en/guides/jarvis-ai-assistant-for-pc.html">Set up a Jarvis-like assistant that speaks and acts on your PC</a></li>
+        <li><a href="/en/privacy.html">Understand which data Jimy keeps on your PC</a></li>
+        <li><a href="/en/guides/">All Jimy guides</a></li>
+      </ul>
+    </section>
+    <div class="cta-box">
+      <h2>Talk to your PC and let Jimy help</h2>
+      <p>Install Jimy for free, choose a local or online model and test a safe first request. The app is open source, and Jimy’s speech recognition stays on your PC.</p>
+      <a class="btn btn-main" href="https://github.com/Jimmyjoe13/jimmy-agent/releases/latest/download/Jimy-setup.exe" data-track="download">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" width="20" height="20"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>
+        Download Jimy for Windows (free)
+      </a>
+      <p style="margin-top:14px;font-size:13px;color:var(--ink-mute)">Windows 10 / 11 · Open source · <a href="/en/#defender" style="color:var(--coral)">Windows blocking the installer?</a></p>
+    </div>
+  </div>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span class="brand"><span class="brand-mark" role="img" aria-label="Agent Jimy"></span><strong>Jimy</strong></span>
+    <span>Jimy, with a single M · jimy-agent.me</span>
+    <nav aria-label="Footer links">
+      <a href="https://github.com/Jimmyjoe13/jimmy-agent">GitHub</a>
+      <a href="/en/privacy.html">Privacy policy</a>
+      <a href="/en/code-signing.html">Code signing policy</a>
+      <a href="/en/guides/">Guides</a>
+    </nav>
+  </div>
+</footer>
+<script src="/assets/tracking.js?v=2" defer></script>
+</body>
+</html>

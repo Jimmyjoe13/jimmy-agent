@@ -84,6 +84,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/guides/"/>
   </url>
   <url>
+    <loc>https://jimy-agent.me/guides/assistant-vocal-windows-11.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jimy-agent.me/guides/assistant-vocal-windows-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html"/>
+  </url>
+  <url>
+    <loc>https://jimy-agent.me/en/guides/voice-assistant-windows-11.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://jimy-agent.me/guides/assistant-vocal-windows-11.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://jimy-agent.me/en/guides/voice-assistant-windows-11.html"/>
+  </url>
+  <url>
     <loc>https://jimy-agent.me/guides/assistant-ia-comme-jarvis-pc.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
